@@ -7,9 +7,9 @@ Generert: 2026-12-02
 Dager kjørt: 90
 
 📊 PER-STRATEGI RESULTATER (KUMULATIV):
-   🎯 Sigma (μ−kσ): V:952 T:3466  (21.5%)
-   🧪 Modifisert:   V:1305 T:3113  (29.5%)
-   📊 Mean-basert:  V:1426 T:2992  (32.3%)
+   🎯 Sigma (μ−kσ): V:952 T:3470  (21.5%)
+   🧪 Modifisert:   V:1306 T:3116  (29.5%)
+   📊 Mean-basert:  V:1427 T:2995  (32.3%)
 
 🏙️ PER-BY 3-STRATEGI W/L (KUMULATIV, MIN-SAMPLE):
    By                                      Sigma       Modifisert             Mean
@@ -33,16 +33,16 @@ Dager kjørt: 90
    Istanbul, TR                 15W/74L (16.9%, n=89) 36W/53L (40.4%, n=89) 22W/67L (24.7%, n=89)
    Jeddah, SA                   0W/89L (0.0%, n=89) 34W/55L (38.2%, n=89) 32W/57L (36.0%, n=89)
    Jinan, CN                    22W/3L (88.0%, n=25) 23W/2L (92.0%, n=25) 22W/3L (88.0%, n=25)
-   Karachi, PK                  8W/81L (9.0%, n=89) 18W/71L (20.2%, n=89) 33W/56L (37.1%, n=89)
+   Karachi, PK                  8W/82L (8.9%, n=90) 18W/72L (20.0%, n=90) 34W/56L (37.8%, n=90)
    Kuala Lumpur, MY             3W/87L (3.3%, n=90) 28W/62L (31.1%, n=90) 20W/70L (22.2%, n=90)
    London, UK                   24W/65L (27.0%, n=89) 44W/45L (49.4%, n=89) 34W/55L (38.2%, n=89)
    Los Angeles, US              14W/74L (15.9%, n=88) 17W/71L (19.3%, n=88) 19W/69L (21.6%, n=88)
-   Lucknow, IN                  30W/59L (33.7%, n=89) 50W/39L (56.2%, n=89) 48W/41L (53.9%, n=89)
+   Lucknow, IN                  30W/60L (33.3%, n=90) 50W/40L (55.6%, n=90) 48W/42L (53.3%, n=90)
    Madrid, ES                   12W/77L (13.5%, n=89) 32W/57L (36.0%, n=89) 23W/66L (25.8%, n=89)
    Manila, PH                   25W/65L (27.8%, n=90) 31W/59L (34.4%, n=90) 33W/57L (36.7%, n=90)
    Mexico City, MX              38W/50L (43.2%, n=88) 41W/47L (46.6%, n=88) 28W/60L (31.8%, n=88)
    Miami, US                    24W/65L (27.0%, n=89) 20W/69L (22.5%, n=89) 14W/75L (15.7%, n=89)
-   Milan, IT                    18W/71L (20.2%, n=89) 14W/75L (15.7%, n=89) 29W/60L (32.6%, n=89)
+   Milan, IT                    18W/72L (20.0%, n=90) 15W/75L (16.7%, n=90) 29W/61L (32.2%, n=90)
    Moscow, RU                   23W/66L (25.8%, n=89) 31W/58L (34.8%, n=89) 19W/70L (21.3%, n=89)
    Munich, DE                   26W/63L (29.2%, n=89) 32W/57L (36.0%, n=89) 30W/59L (33.7%, n=89)
    New York, US                 19W/70L (21.3%, n=89) 34W/55L (38.2%, n=89) 29W/60L (32.6%, n=89)
@@ -58,7 +58,7 @@ Dager kjørt: 90
    Singapore, SG                10W/80L (11.1%, n=90) 29W/61L (32.2%, n=90) 31W/59L (34.4%, n=90)
    Taipei, TW                   21W/69L (23.3%, n=90) 20W/70L (22.2%, n=90) 31W/59L (34.4%, n=90)
    Tel Aviv, IL                 34W/55L (38.2%, n=89) 24W/65L (27.0%, n=89) 36W/53L (40.4%, n=89)
-   Tokyo, JP                    27W/62L (30.3%, n=89) 31W/58L (34.8%, n=89) 29W/60L (32.6%, n=89)
+   Tokyo, JP                    27W/63L (30.0%, n=90) 31W/59L (34.4%, n=90) 29W/61L (32.2%, n=90)
    Toronto, CA                  10W/79L (11.2%, n=89) 36W/53L (40.4%, n=89) 33W/56L (37.1%, n=89)
    Warsaw, PL                   30W/59L (33.7%, n=89) 31W/58L (34.8%, n=89) 40W/49L (44.9%, n=89)
    Wellington, NZ               34W/56L (37.8%, n=90) 43W/47L (47.8%, n=90) 40W/50L (44.4%, n=90)
@@ -87,16 +87,16 @@ Dager kjørt: 90
    Istanbul, TR                        ⏳        ⏳        ⏳              —
    Jeddah, SA                          ⏳        ⏳        ⏳              —
    Jinan, CN                           ⏳        ⏳        ⏳              —
-   Karachi, PK                         ⏳        ⏳        ⏳              —
+   Karachi, PK                         ❌        ❌        ✅         30.0°C
    Kuala Lumpur, MY                    ❌        ❌        ❌         33.0°C
    London, UK                          ⏳        ⏳        ⏳              —
    Los Angeles, US                     ⏳        ⏳        ⏳              —
-   Lucknow, IN                         ⏳        ⏳        ⏳              —
+   Lucknow, IN                         ❌        ❌        ❌         24.0°C
    Madrid, ES                          ⏳        ⏳        ⏳              —
    Manila, PH                          ❌        ✅        ❌         33.0°C
    Mexico City, MX                     ⏳        ⏳        ⏳              —
    Miami, US                           ⏳        ⏳        ⏳              —
-   Milan, IT                           ⏳        ⏳        ⏳              —
+   Milan, IT                           ❌        ✅        ❌  7°C or higher
    Moscow, RU                          ⏳        ⏳        ⏳              —
    Munich, DE                          ⏳        ⏳        ⏳              —
    New York, US                        ⏳        ⏳        ⏳              —
@@ -112,7 +112,7 @@ Dager kjørt: 90
    Singapore, SG                       ❌        ✅        ✅         33.0°C
    Taipei, TW                          ❌        ❌        ✅         31.0°C
    Tel Aviv, IL                        ⏳        ⏳        ⏳              —
-   Tokyo, JP                           ⏳        ⏳        ⏳              —
+   Tokyo, JP                           ❌        ❌        ❌         16.0°C
    Toronto, CA                         ⏳        ⏳        ⏳              —
    Warsaw, PL                          ⏳        ⏳        ⏳              —
    Wellington, NZ                      ✅        ✅        ✅         20.0°C
@@ -123,7 +123,7 @@ Dager kjørt: 90
 
 🌡️ PEAK vs RESOLUTION — KUMULATIV
 
-   Samples: 5384  ·  Bias (snitt avvik): -0.479°C  ·  MAE: 1.012°C  ·  RMSE: 1.304°C  ·  Std: 1.212°C
+   Samples: 5387  ·  Bias (snitt avvik): -0.479°C  ·  MAE: 1.012°C  ·  RMSE: 1.303°C  ·  Std: 1.212°C
 
    By                         n   Bias °C     MAE    RMSE     Std  Flagg
    Taipei, TW               108     -1.45    1.54    1.78    1.04  
@@ -136,8 +136,8 @@ Dager kjørt: 90
    Panama City, PA          106     -0.86    1.13    1.42    1.14  
    Wellington, NZ           111     -0.84    0.94    1.14    0.77  
    Houston, US              111     -0.84    1.06    1.33    1.04  
-   Lucknow, IN              105     -0.76    0.92    1.08    0.76  
    Paris, FR                111     -0.76    1.00    1.18    0.91  
+   Lucknow, IN              106     -0.76    0.91    1.07    0.76  
    Warsaw, PL               110     -0.74    0.93    1.20    0.95  
    Moscow, RU               108     -0.72    1.17    1.93    1.79  
    Austin, US               110     -0.72    1.12    1.36    1.16  
@@ -148,8 +148,8 @@ Dager kjørt: 90
    Cape Town, ZA            109     +0.67    1.14    1.50    1.35  
    Buenos Aires, AR         111     -0.66    1.06    1.29    1.11  
    Chicago, US              111     -0.60    1.04    1.38    1.25  
-   Tokyo, JP                108     -0.60    1.14    1.40    1.27  
    Mexico City, MX          101     -0.60    1.22    1.43    1.30  
+   Tokyo, JP                109     -0.59    1.14    1.39    1.27  
    Madrid, ES               112     -0.57    0.83    1.02    0.85  
    San Francisco, US        110     +0.55    1.23    1.74    1.66  
    Singapore, SG            107     -0.54    0.90    1.13    1.00  
@@ -172,7 +172,7 @@ Dager kjørt: 90
    Helsinki, FI             112     -0.21    0.66    0.99    0.97  
    Ankara, TR               111     -0.18    0.78    1.10    1.09  
    Tel Aviv, IL             113     -0.09    0.63    0.82    0.82  
-   Karachi, PK              105     -0.09    0.61    0.76    0.76  
+   Karachi, PK              106     -0.09    0.61    0.76    0.76  
    Wuhan, CN                107     -0.08    1.24    1.49    1.49  
    Qingdao, CN              107     +0.08    0.78    1.01    1.01  
    Istanbul, TR             111     +0.05    0.68    0.85    0.85  

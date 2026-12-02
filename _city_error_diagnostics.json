@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T10:38:00.770196+00:00",
+  "updated": "2026-12-02T14:05:26.535376+00:00",
   "rule": "|bias| / within-city sigma: > 1 => STATION_OFFSET, positive => SIGN_INVERTED, else NOISE",
   "thresholds": {
     "station_bias_mean_c": 0.75,
@@ -12,8 +12,8 @@
     "n_cities": 51,
     "n_station_offset": 1,
     "n_sign_inverted": 0,
-    "n_noise": 41,
-    "n_ok": 9
+    "n_noise": 42,
+    "n_ok": 8
   },
   "cities": [
     {
@@ -198,15 +198,15 @@
     },
     {
       "city": "Karachi, PK",
-      "n": 67,
-      "mean_error_c": -0.587,
-      "median_error_c": -0.569,
-      "mae_c": 0.776,
-      "rmse_c": 0.981,
-      "std_error_c": 0.791,
+      "n": 68,
+      "mean_error_c": -0.586,
+      "median_error_c": -0.549,
+      "mae_c": 0.773,
+      "rmse_c": 0.975,
+      "std_error_c": 0.785,
       "bias_sign": "negative",
-      "bias_magnitude_c": 0.587,
-      "bias_over_sigma": 0.742,
+      "bias_magnitude_c": 0.586,
+      "bias_over_sigma": 0.747,
       "unit": "C",
       "classification": "OK",
       "cause": "within tolerance — no systematic miss cause detected"
@@ -467,36 +467,6 @@
       "cause": "scatter dominates the offset (|mean|/σ = 0.17, std 1.71°C) — model/noise error rather than a fixed station offset"
     },
     {
-      "city": "Lucknow, IN",
-      "n": 67,
-      "mean_error_c": -0.208,
-      "median_error_c": -0.2,
-      "mae_c": 0.497,
-      "rmse_c": 0.644,
-      "std_error_c": 0.614,
-      "bias_sign": "negative",
-      "bias_magnitude_c": 0.208,
-      "bias_over_sigma": 0.338,
-      "unit": "C",
-      "classification": "OK",
-      "cause": "within tolerance — no systematic miss cause detected"
-    },
-    {
-      "city": "Tokyo, JP",
-      "n": 85,
-      "mean_error_c": -0.206,
-      "median_error_c": -0.245,
-      "mae_c": 0.836,
-      "rmse_c": 1.012,
-      "std_error_c": 0.997,
-      "bias_sign": "negative",
-      "bias_magnitude_c": 0.206,
-      "bias_over_sigma": 0.207,
-      "unit": "C",
-      "classification": "OK",
-      "cause": "within tolerance — no systematic miss cause detected"
-    },
-    {
       "city": "Paris, FR",
       "n": 88,
       "mean_error_c": -0.202,
@@ -540,6 +510,36 @@
       "unit": "C",
       "classification": "NOISE",
       "cause": "scatter dominates the offset (|mean|/σ = 0.09, std 2.20°C) — model/noise error rather than a fixed station offset"
+    },
+    {
+      "city": "Lucknow, IN",
+      "n": 68,
+      "mean_error_c": -0.199,
+      "median_error_c": -0.2,
+      "mae_c": 0.496,
+      "rmse_c": 0.641,
+      "std_error_c": 0.614,
+      "bias_sign": "negative",
+      "bias_magnitude_c": 0.199,
+      "bias_over_sigma": 0.324,
+      "unit": "C",
+      "classification": "OK",
+      "cause": "within tolerance — no systematic miss cause detected"
+    },
+    {
+      "city": "Tokyo, JP",
+      "n": 86,
+      "mean_error_c": -0.191,
+      "median_error_c": -0.223,
+      "mae_c": 0.839,
+      "rmse_c": 1.014,
+      "std_error_c": 1.001,
+      "bias_sign": "negative",
+      "bias_magnitude_c": 0.191,
+      "bias_over_sigma": 0.19,
+      "unit": "C",
+      "classification": "NOISE",
+      "cause": "scatter dominates the offset (|mean|/σ = 0.19, std 1.00°C) — model/noise error rather than a fixed station offset"
     },
     {
       "city": "Mexico City, MX",
