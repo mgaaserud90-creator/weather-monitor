@@ -194,21 +194,19 @@ const ALL_CITIES = [
   {name: "Jinan, CN", lat: 36.8572, lon: 117.2158, tz: "Asia/Shanghai", peakStart: 14, peakEnd: 16}
 ];
 const ACTUAL_PEAK_DATA = {
-  "Seattle, US": {actual_peak: 8.6, peak_detected_at: "", recommendation: "None", spill: 8},
   "London, UK": {actual_peak: 9.0, peak_detected_at: "", recommendation: "None", spill: 10},
-  "Beijing, CN": {actual_peak: 5.0, peak_detected_at: "", recommendation: "None", spill: 7},
-  "Istanbul, TR": {actual_peak: 6.3, peak_detected_at: "", recommendation: "None", spill: 6},
+  "Beijing, CN": {actual_peak: 4.8, peak_detected_at: "2026-12-05T13:59:43.789121+00:00", recommendation: "⏳ AVVENT — peak=4.8°C, spill=7°C (gap=2.2°C)", spill: 7},
+  "Istanbul, TR": {actual_peak: 6.3, peak_detected_at: "2026-12-05T17:24:23.242468+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=-0.3°C)", spill: 6},
   "Paris, FR": {actual_peak: 6.5, peak_detected_at: "", recommendation: "None", spill: 7},
   "Warsaw, PL": {actual_peak: 2.0, peak_detected_at: "", recommendation: "None", spill: 2},
-  "Amsterdam, NL": {actual_peak: 7.6, peak_detected_at: "", recommendation: "None", spill: 7},
+  "Amsterdam, NL": {actual_peak: 7.6, peak_detected_at: "", recommendation: "None", spill: 8},
   "Ankara, TR": {actual_peak: 4.5, peak_detected_at: "", recommendation: "None", spill: 3},
   "Manila, PH": {actual_peak: 31.7, peak_detected_at: "", recommendation: "None", spill: 32},
   "Milan, IT": {actual_peak: 5.6, peak_detected_at: "", recommendation: "None", spill: 8},
-  "Moscow, RU": {actual_peak: -5.1, peak_detected_at: "", recommendation: "None", spill: -5},
+  "Moscow, RU": {actual_peak: -5.1, peak_detected_at: "", recommendation: "None", spill: -4},
   "Busan, KR": {actual_peak: 17.7, peak_detected_at: "", recommendation: "None", spill: 20},
   "Jinan, CN": {actual_peak: 10.6, peak_detected_at: "", recommendation: "None", spill: 10},
   "Helsinki, FI": {actual_peak: 3.1, peak_detected_at: "", recommendation: "None", spill: 4},
-  "Wellington, NZ": {actual_peak: 20.2, peak_detected_at: "", recommendation: "None", spill: 20},
   "Tokyo, JP": {actual_peak: 16.5, peak_detected_at: "", recommendation: "None", spill: 16},
   "Qingdao, CN": {actual_peak: 15.2, peak_detected_at: "", recommendation: "None", spill: 14},
   "Karachi, PK": {actual_peak: 30.2, peak_detected_at: "", recommendation: "None", spill: 29},
@@ -231,8 +229,8 @@ const ACTUAL_PEAK_DATA = {
   "Kuala Lumpur, MY": {actual_peak: 32.5, peak_detected_at: "", recommendation: "None", spill: 32}
 };
 const MARKET_PRICES = {};
-const AUTO_SELECT_CITIES = ["Madrid, ES", "Paris, FR", "Munich, DE", "Milan, IT", "Helsinki, FI", "Jeddah, SA", "Istanbul, TR", "Ankara, TR", "Lucknow, IN", "Karachi, PK", "Amsterdam, NL", "Warsaw, PL", "Cape Town, ZA", "Tel Aviv, IL", "Moscow, RU"];
-const AUTO_SELECT_GENERATED = "2026-12-05 13:14:22 UTC";
+const AUTO_SELECT_CITIES = ["Madrid, ES", "Paris, FR", "Munich, DE", "London, UK", "Milan, IT", "Helsinki, FI", "Amsterdam, NL", "Warsaw, PL", "Buenos Aires, AR", "Sao Paulo, BR"];
+const AUTO_SELECT_GENERATED = "2026-12-05 17:29:45 UTC";
 
 // ---- State ----
 const activeCities = new Set();  // city names currently monitored
