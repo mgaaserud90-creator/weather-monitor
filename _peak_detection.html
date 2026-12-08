@@ -194,34 +194,12 @@ const ALL_CITIES = [
   {name: "Jinan, CN", lat: 36.8572, lon: 117.2158, tz: "Asia/Shanghai", peakStart: 14, peakEnd: 16}
 ];
 const ACTUAL_PEAK_DATA = {
-  "Busan, KR": {actual_peak: 14.1, peak_detected_at: "", recommendation: "None", spill: 16},
-  "Seattle, US": {actual_peak: 9.7, peak_detected_at: "2026-12-08T05:20:20.470955+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=-0.7°C)", spill: 9},
-  "Chengdu, CN": {actual_peak: 12.5, peak_detected_at: "2026-12-08T11:27:54.751018+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=-0.5°C)", spill: 12},
-  "Qingdao, CN": {actual_peak: 4.0, peak_detected_at: "", recommendation: "None", spill: 3},
-  "Jinan, CN": {actual_peak: 3.7, peak_detected_at: "", recommendation: "None", spill: 3},
-  "Zhengzhou, CN": {actual_peak: 2.7, peak_detected_at: "", recommendation: "None", spill: 4},
-  "Seoul (Incheon), KR": {actual_peak: 7.4, peak_detected_at: "", recommendation: "None", spill: 8},
-  "Wuhan, CN": {actual_peak: 4.9, peak_detected_at: "", recommendation: "None", spill: 4},
-  "Wellington, NZ": {actual_peak: 18.3, peak_detected_at: "", recommendation: "None", spill: 19},
-  "Guangzhou, CN": {actual_peak: 28.2, peak_detected_at: "", recommendation: "None", spill: 29},
-  "San Francisco, US": {actual_peak: 14.6, peak_detected_at: "", recommendation: "None", spill: 13},
-  "Chongqing, CN": {actual_peak: 10.2, peak_detected_at: "", recommendation: "None", spill: 10},
-  "Kuala Lumpur, MY": {actual_peak: 30.3, peak_detected_at: "", recommendation: "None", spill: 31},
-  "Hong Kong, HK": {actual_peak: 26.2, peak_detected_at: "", recommendation: "None", spill: 27},
-  "Shanghai, CN": {actual_peak: 12.2, peak_detected_at: "", recommendation: "None", spill: 13},
-  "Manila, PH": {actual_peak: 32.7, peak_detected_at: "", recommendation: "None", spill: 33},
-  "Beijing, CN": {actual_peak: -2.0, peak_detected_at: "", recommendation: "None", spill: 1},
   "Karachi, PK": {actual_peak: 29.1, peak_detected_at: "", recommendation: "None", spill: 28},
-  "Singapore, SG": {actual_peak: 31.3, peak_detected_at: "", recommendation: "None", spill: 32},
-  "Tokyo, JP": {actual_peak: 20.6, peak_detected_at: "", recommendation: "None", spill: 20},
-  "Shenzhen, CN": {actual_peak: 28.1, peak_detected_at: "", recommendation: "None", spill: 27},
-  "Taipei, TW": {actual_peak: 28.7, peak_detected_at: "", recommendation: "None", spill: 31},
-  "Los Angeles, US": {actual_peak: 19.4, peak_detected_at: "", recommendation: "None", spill: 19},
   "Lucknow, IN": {actual_peak: 24.0, peak_detected_at: "", recommendation: "None", spill: 25},
-  "London, UK": {actual_peak: 8.9, peak_detected_at: "", recommendation: "None", spill: 9},
-  "Helsinki, FI": {actual_peak: 1.1, peak_detected_at: "", recommendation: "None", spill: 2},
+  "London, UK": {actual_peak: 9.4, peak_detected_at: "2026-12-08T20:43:21.877303+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=-0.4°C)", spill: 9},
+  "Helsinki, FI": {actual_peak: 1.1, peak_detected_at: "2026-12-08T20:43:22.593717+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=0.9°C)", spill: 2},
   "Warsaw, PL": {actual_peak: 2.6, peak_detected_at: "", recommendation: "None", spill: 4},
-  "Moscow, RU": {actual_peak: -0.5, peak_detected_at: "", recommendation: "None", spill: 1},
+  "Moscow, RU": {actual_peak: -0.4, peak_detected_at: "2026-12-08T20:43:23.304408+00:00", recommendation: "⏳ AVVENT — peak=-0.4°C, spill=1°C (gap=1.4°C)", spill: 1},
   "Munich, DE": {actual_peak: 1.6, peak_detected_at: "", recommendation: "None", spill: 2},
   "Amsterdam, NL": {actual_peak: 6.7, peak_detected_at: "", recommendation: "None", spill: 8},
   "Milan, IT": {actual_peak: 6.1, peak_detected_at: "", recommendation: "None", spill: 7},
@@ -234,8 +212,8 @@ const ACTUAL_PEAK_DATA = {
   "Cape Town, ZA": {actual_peak: 27.3, peak_detected_at: "", recommendation: "None", spill: 23}
 };
 const MARKET_PRICES = {};
-const AUTO_SELECT_CITIES = ["New York, US", "London, UK", "Dallas, US", "Houston, US", "Atlanta, US", "Chicago, US", "Toronto, CA", "Austin, US", "Miami, US", "Buenos Aires, AR", "Mexico City, MX", "Sao Paulo, BR", "Panama City, PA"];
-const AUTO_SELECT_GENERATED = "2026-12-08 19:53:11 UTC";
+const AUTO_SELECT_CITIES = ["New York, US", "Dallas, US", "Houston, US", "Atlanta, US", "Chicago, US", "Toronto, CA", "Austin, US", "Miami, US", "Buenos Aires, AR", "Denver, US", "Mexico City, MX", "Sao Paulo, BR", "Panama City, PA"];
+const AUTO_SELECT_GENERATED = "2026-12-08 20:46:18 UTC";
 
 // ---- State ----
 const activeCities = new Set();  // city names currently monitored
