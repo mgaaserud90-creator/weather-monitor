@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated": "2026-12-10T14:44:50.874371+00:00",
+    "generated": "2026-12-11T01:55:34.596459+00:00",
     "description": "Modifisert strategy: per-city provider removal + inverse-MSE reweighting + per-city correction.",
     "removal_rule": {
       "consistent_misser": "|bias| >= 1.0°C AND sign-agreement >= 70%",
@@ -11,19 +11,19 @@
     "win_rule": "WIN iff spill matches the resolved bucket (project _spill_vs_polymarket_result / _spill_vs_threshold_result)",
     "n_cities_with_config": 51,
     "n_cities_with_bets": 51,
-    "n_cities_with_today_spill": 51,
+    "n_cities_with_today_spill": 25,
     "backfill_first_date": "2026-08-11",
-    "backfill_last_date": "2026-12-10",
-    "n_resolved_rows": 5901,
-    "n_unresolved_rows": 206,
+    "backfill_last_date": "2026-12-11",
+    "n_resolved_rows": 5929,
+    "n_unresolved_rows": 203,
     "history_source": "per-provider _weighted_mean_predictions.json + BMA fallback from _model_quality_log.json; resolved vs _resolved_markets_log.json",
     "avg_providers_removed_per_city": 3.0,
     "total_providers_removed": 153
   },
   "overall": {
-    "wins": 1858,
-    "losses": 4043,
-    "bets": 5901,
+    "wins": 1865,
+    "losses": 4064,
+    "bets": 5929,
     "win_rate": 31.5,
     "plain_mean_wins": 314,
     "plain_mean_losses": 790,
@@ -78,9 +78,9 @@
         "params_source": "oos"
       },
       "wins": 51,
-      "losses": 70,
-      "bets": 121,
-      "win_rate": 42.1
+      "losses": 71,
+      "bets": 122,
+      "win_rate": 41.8
     },
     "Ankara, TR": {
       "unit": "C",
@@ -144,10 +144,10 @@
         },
         "params_source": "oos"
       },
-      "wins": 54,
-      "losses": 68,
+      "wins": 55,
+      "losses": 67,
       "bets": 122,
-      "win_rate": 44.3
+      "win_rate": 45.1
     },
     "Atlanta, US": {
       "unit": "F",
@@ -206,9 +206,9 @@
         "params_source": "oos"
       },
       "wins": 11,
-      "losses": 109,
-      "bets": 120,
-      "win_rate": 9.2
+      "losses": 110,
+      "bets": 121,
+      "win_rate": 9.1
     },
     "Austin, US": {
       "unit": "F",
@@ -249,10 +249,10 @@
         },
         "params_source": "oos"
       },
-      "wins": 37,
+      "wins": 38,
       "losses": 82,
-      "bets": 119,
-      "win_rate": 31.1
+      "bets": 120,
+      "win_rate": 31.7
     },
     "Beijing, CN": {
       "unit": "C",
@@ -329,9 +329,9 @@
         "params_source": "oos"
       },
       "wins": 39,
-      "losses": 82,
-      "bets": 121,
-      "win_rate": 32.2
+      "losses": 83,
+      "bets": 122,
+      "win_rate": 32.0
     },
     "Busan, KR": {
       "unit": "C",
@@ -463,10 +463,10 @@
         },
         "params_source": "oos"
       },
-      "wins": 36,
+      "wins": 37,
       "losses": 85,
-      "bets": 121,
-      "win_rate": 29.8
+      "bets": 122,
+      "win_rate": 30.3
     },
     "Chengdu, CN": {
       "unit": "C",
@@ -559,9 +559,9 @@
         "params_source": "oos"
       },
       "wins": 23,
-      "losses": 95,
-      "bets": 118,
-      "win_rate": 19.5
+      "losses": 96,
+      "bets": 119,
+      "win_rate": 19.3
     },
     "Chongqing, CN": {
       "unit": "C",
@@ -662,9 +662,9 @@
         "params_source": "oos"
       },
       "wins": 14,
-      "losses": 105,
-      "bets": 119,
-      "win_rate": 11.8
+      "losses": 106,
+      "bets": 120,
+      "win_rate": 11.7
     },
     "Denver, US": {
       "unit": "F",
@@ -722,9 +722,9 @@
         "params_source": "oos"
       },
       "wins": 18,
-      "losses": 101,
-      "bets": 119,
-      "win_rate": 15.1
+      "losses": 102,
+      "bets": 120,
+      "win_rate": 15.0
     },
     "Guangzhou, CN": {
       "unit": "C",
@@ -839,9 +839,9 @@
         "params_source": "oos"
       },
       "wins": 53,
-      "losses": 67,
-      "bets": 120,
-      "win_rate": 44.2
+      "losses": 68,
+      "bets": 121,
+      "win_rate": 43.8
     },
     "Hong Kong, HK": {
       "unit": "C",
@@ -882,9 +882,9 @@
         "params_source": "oos"
       },
       "wins": 32,
-      "losses": 81,
-      "bets": 113,
-      "win_rate": 28.3
+      "losses": 82,
+      "bets": 114,
+      "win_rate": 28.1
     },
     "Houston, US": {
       "unit": "F",
@@ -919,9 +919,9 @@
         "params_source": "oos"
       },
       "wins": 30,
-      "losses": 89,
-      "bets": 119,
-      "win_rate": 25.2
+      "losses": 90,
+      "bets": 120,
+      "win_rate": 25.0
     },
     "Istanbul, TR": {
       "unit": "C",
@@ -969,10 +969,10 @@
         },
         "params_source": "oos"
       },
-      "wins": 42,
+      "wins": 43,
       "losses": 79,
-      "bets": 121,
-      "win_rate": 34.7
+      "bets": 122,
+      "win_rate": 35.2
     },
     "Jeddah, SA": {
       "unit": "C",
@@ -1185,10 +1185,10 @@
         },
         "params_source": "oos"
       },
-      "wins": 61,
+      "wins": 62,
       "losses": 60,
-      "bets": 121,
-      "win_rate": 50.4
+      "bets": 122,
+      "win_rate": 50.8
     },
     "Los Angeles, US": {
       "unit": "F",
@@ -1239,9 +1239,9 @@
         "params_source": "oos"
       },
       "wins": 21,
-      "losses": 98,
-      "bets": 119,
-      "win_rate": 17.6
+      "losses": 99,
+      "bets": 120,
+      "win_rate": 17.5
     },
     "Lucknow, IN": {
       "unit": "C",
@@ -1333,10 +1333,10 @@
         },
         "params_source": "oos"
       },
-      "wins": 45,
+      "wins": 46,
       "losses": 76,
-      "bets": 121,
-      "win_rate": 37.2
+      "bets": 122,
+      "win_rate": 37.7
     },
     "Manila, PH": {
       "unit": "C",
@@ -1420,9 +1420,9 @@
         "params_source": "oos"
       },
       "wins": 57,
-      "losses": 62,
-      "bets": 119,
-      "win_rate": 47.9
+      "losses": 63,
+      "bets": 120,
+      "win_rate": 47.5
     },
     "Miami, US": {
       "unit": "F",
@@ -1472,9 +1472,9 @@
         "params_source": "oos"
       },
       "wins": 25,
-      "losses": 95,
-      "bets": 120,
-      "win_rate": 20.8
+      "losses": 96,
+      "bets": 121,
+      "win_rate": 20.7
     },
     "Milan, IT": {
       "unit": "C",
@@ -1532,9 +1532,9 @@
         "params_source": "oos"
       },
       "wins": 27,
-      "losses": 94,
-      "bets": 121,
-      "win_rate": 22.3
+      "losses": 95,
+      "bets": 122,
+      "win_rate": 22.1
     },
     "Moscow, RU": {
       "unit": "C",
@@ -1567,9 +1567,9 @@
         "params_source": "oos"
       },
       "wins": 42,
-      "losses": 78,
-      "bets": 120,
-      "win_rate": 35.0
+      "losses": 79,
+      "bets": 121,
+      "win_rate": 34.7
     },
     "Munich, DE": {
       "unit": "C",
@@ -1642,9 +1642,9 @@
         "params_source": "oos"
       },
       "wins": 37,
-      "losses": 84,
-      "bets": 121,
-      "win_rate": 30.6
+      "losses": 85,
+      "bets": 122,
+      "win_rate": 30.3
     },
     "New York, US": {
       "unit": "F",
@@ -1727,9 +1727,9 @@
         "params_source": "oos"
       },
       "wins": 31,
-      "losses": 88,
-      "bets": 119,
-      "win_rate": 26.1
+      "losses": 89,
+      "bets": 120,
+      "win_rate": 25.8
     },
     "Paris, FR": {
       "unit": "C",
@@ -1783,10 +1783,10 @@
         "params": {},
         "params_source": "none"
       },
-      "wins": 38,
+      "wins": 39,
       "losses": 83,
-      "bets": 121,
-      "win_rate": 31.4
+      "bets": 122,
+      "win_rate": 32.0
     },
     "Qingdao, CN": {
       "unit": "C",
@@ -1963,9 +1963,9 @@
         "params_source": "oos"
       },
       "wins": 37,
-      "losses": 84,
-      "bets": 121,
-      "win_rate": 30.6
+      "losses": 85,
+      "bets": 122,
+      "win_rate": 30.3
     },
     "Seattle, US": {
       "unit": "F",
@@ -2023,9 +2023,9 @@
         "params_source": "oos"
       },
       "wins": 31,
-      "losses": 88,
-      "bets": 119,
-      "win_rate": 26.1
+      "losses": 89,
+      "bets": 120,
+      "win_rate": 25.8
     },
     "Seoul (Incheon), KR": {
       "unit": "C",
@@ -2202,9 +2202,9 @@
         "params_source": "oos"
       },
       "wins": 43,
-      "losses": 72,
-      "bets": 115,
-      "win_rate": 37.4
+      "losses": 73,
+      "bets": 116,
+      "win_rate": 37.1
     },
     "Singapore, SG": {
       "unit": "C",
@@ -2363,9 +2363,9 @@
         "params_source": "oos"
       },
       "wins": 36,
-      "losses": 85,
-      "bets": 121,
-      "win_rate": 29.8
+      "losses": 86,
+      "bets": 122,
+      "win_rate": 29.5
     },
     "Tokyo, JP": {
       "unit": "C",
@@ -2437,9 +2437,9 @@
         "params_source": "none"
       },
       "wins": 51,
-      "losses": 69,
-      "bets": 120,
-      "win_rate": 42.5
+      "losses": 70,
+      "bets": 121,
+      "win_rate": 42.1
     },
     "Warsaw, PL": {
       "unit": "C",
@@ -2478,9 +2478,9 @@
         "params_source": "none"
       },
       "wins": 49,
-      "losses": 72,
-      "bets": 121,
-      "win_rate": 40.5
+      "losses": 73,
+      "bets": 122,
+      "win_rate": 40.2
     },
     "Wellington, NZ": {
       "unit": "C",
@@ -2637,36 +2637,17 @@
     }
   },
   "today": {
-    "date": "2026-12-10",
-    "computed_at": "2026-12-10T14:44:50.875145+00:00",
+    "date": "2026-12-11",
+    "computed_at": "2026-12-11T01:55:34.597241+00:00",
     "source_priority": "Full daily series: 1) per-provider values from _weighted_mean_predictions.json (Open-Meteo per-model source); 2) BMA mean from every _model_quality_log.json run + city correction (fallback). Every row is resolved against _resolved_markets_log.json and contributes to the cumulative statistics. Each city's chosen path is recorded in rows[].today_source.",
     "rows": {
-      "Amsterdam, NL": {
-        "date": "2026-12-10",
-        "spill": 12,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 11.051,
-        "corrected_mean": 11.801,
-        "correction_method": "median",
-        "correction_params": {
-          "c": 0.75
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 18.44,
-          "icon": 26.02,
-          "gem": 26.06,
-          "ukmo": 29.48
-        },
-        "result": null
-      },
       "Ankara, TR": {
-        "date": "2026-12-10",
-        "spill": 2,
+        "date": "2026-12-11",
+        "spill": 3,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 1.81,
-        "corrected_mean": 2.485,
+        "weighted_mean": 2.416,
+        "corrected_mean": 3.091,
         "correction_method": "additive",
         "correction_params": {
           "c": 0.6750000000000002
@@ -2675,56 +2656,15 @@
           "ecmwf_ifs": 53.59,
           "gem": 46.41
         },
-        "result": "LOSS"
-      },
-      "Atlanta, US": {
-        "date": "2026-12-10",
-        "spill": 24,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 12.953,
-        "corrected_mean": 24.1183,
-        "correction_method": "linear",
-        "correction_params": {
-          "a": 17.455439024390213,
-          "b": 0.5143902439024399
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 11.69,
-          "gfs": 33.76,
-          "icon": 20.8,
-          "hrrr": 33.76
-        },
-        "result": null
-      },
-      "Austin, US": {
-        "date": "2026-12-10",
-        "spill": 20,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 19.297,
-        "corrected_mean": 20.2295,
-        "correction_method": "additive",
-        "correction_params": {
-          "c": 0.9325000000000004
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 8.36,
-          "gfs": 21.04,
-          "icon": 17.06,
-          "gem": 13.15,
-          "ukmo": 19.35,
-          "hrrr": 21.04
-        },
         "result": null
       },
       "Beijing, CN": {
-        "date": "2026-12-10",
-        "spill": 4,
+        "date": "2026-12-11",
+        "spill": 3,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": -0.816,
-        "corrected_mean": 3.5116,
+        "weighted_mean": -1.9,
+        "corrected_mean": 2.5599,
         "correction_method": "linear",
         "correction_params": {
           "a": 4.227900241351566,
@@ -2737,36 +2677,15 @@
           "ukmo": 23.73,
           "jma": 16.74
         },
-        "result": "LOSS"
-      },
-      "Buenos Aires, AR": {
-        "date": "2026-12-10",
-        "spill": 31,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 28.966,
-        "corrected_mean": 30.6196,
-        "correction_method": "multiplicative",
-        "correction_params": {
-          "k": 1.0570890283134564
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 27.96,
-          "gfs": 10.43,
-          "icon": 20.1,
-          "gem": 13.77,
-          "ukmo": 19.17,
-          "jma": 8.57
-        },
         "result": null
       },
       "Busan, KR": {
-        "date": "2026-12-10",
-        "spill": 12,
+        "date": "2026-12-11",
+        "spill": 13,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 10.503,
-        "corrected_mean": 11.9121,
+        "weighted_mean": 11.187,
+        "corrected_mean": 12.5961,
         "correction_method": "additive",
         "correction_params": {
           "c": 1.4090909090909092
@@ -2775,33 +2694,15 @@
           "gfs": 55.24,
           "gem": 44.76
         },
-        "result": "LOSS"
-      },
-      "Cape Town, ZA": {
-        "date": "2026-12-10",
-        "spill": 38,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 35.688,
-        "corrected_mean": 38.0324,
-        "correction_method": "linear",
-        "correction_params": {
-          "a": -1.9392793169605085,
-          "b": 1.1200320061102573
-        },
-        "remaining_weights": {
-          "gem": 29.71,
-          "ukmo": 70.29
-        },
         "result": null
       },
       "Chengdu, CN": {
-        "date": "2026-12-10",
-        "spill": 13,
+        "date": "2026-12-11",
+        "spill": 12,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 11.569,
-        "corrected_mean": 12.609,
+        "weighted_mean": 11.193,
+        "corrected_mean": 12.233,
         "correction_method": "additive",
         "correction_params": {
           "c": 1.040000000000001
@@ -2811,37 +2712,15 @@
           "gem": 26.55,
           "ukmo": 34.78
         },
-        "result": "LOSS"
-      },
-      "Chicago, US": {
-        "date": "2026-12-10",
-        "spill": 5,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 5.884,
-        "corrected_mean": 5.419,
-        "correction_method": "median",
-        "correction_params": {
-          "c": -0.46499999999999986
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 15.33,
-          "gfs": 18.02,
-          "icon": 18.78,
-          "gem": 12.01,
-          "jma": 8.49,
-          "hrrr": 18.02,
-          "aifs": 9.35
-        },
         "result": null
       },
       "Chongqing, CN": {
-        "date": "2026-12-10",
-        "spill": 14,
+        "date": "2026-12-11",
+        "spill": 15,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 11.757,
-        "corrected_mean": 13.507,
+        "weighted_mean": 13.435,
+        "corrected_mean": 15.185,
         "correction_method": "additive",
         "correction_params": {
           "c": 1.7499999999999987
@@ -2849,93 +2728,29 @@
         "remaining_weights": {
           "icon": 100.0
         },
-        "result": "LOSS"
-      },
-      "Dallas, US": {
-        "date": "2026-12-10",
-        "spill": 12,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 16.521,
-        "corrected_mean": 12.225,
-        "correction_method": "linear",
-        "correction_params": {
-          "a": -6.987101928374635,
-          "b": 1.1628925619834705
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 15.94,
-          "gfs": 9.46,
-          "icon": 15.0,
-          "gem": 10.67,
-          "ukmo": 12.67,
-          "jma": 11.76,
-          "hrrr": 9.46,
-          "aifs": 15.06
-        },
-        "result": null
-      },
-      "Denver, US": {
-        "date": "2026-12-10",
-        "spill": 12,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 10.457,
-        "corrected_mean": 11.857,
-        "correction_method": "median",
-        "correction_params": {
-          "c": 1.3999999999999986
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 14.22,
-          "gfs": 32.28,
-          "ukmo": 21.22,
-          "hrrr": 32.28
-        },
         "result": null
       },
       "Guangzhou, CN": {
-        "date": "2026-12-10",
-        "spill": 22,
+        "date": "2026-12-11",
+        "spill": 20,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 20.352,
-        "corrected_mean": 22.462,
+        "weighted_mean": 17.726,
+        "corrected_mean": 19.836,
         "correction_method": "additive",
         "correction_params": {
           "c": 2.1099999999999994
         },
         "remaining_weights": {},
-        "result": "LOSS"
-      },
-      "Helsinki, FI": {
-        "date": "2026-12-10",
-        "spill": 0,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": -0.581,
-        "corrected_mean": 0.0607,
-        "correction_method": "additive",
-        "correction_params": {
-          "c": 0.6416666666666669
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 9.61,
-          "gfs": 17.5,
-          "icon": 20.42,
-          "gem": 16.99,
-          "ukmo": 18.47,
-          "jma": 17.0
-        },
         "result": null
       },
       "Hong Kong, HK": {
-        "date": "2026-12-10",
-        "spill": 23,
+        "date": "2026-12-11",
+        "spill": 20,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 22.123,
-        "corrected_mean": 22.923,
+        "weighted_mean": 18.9,
+        "corrected_mean": 19.7,
         "correction_method": "additive",
         "correction_params": {
           "c": 0.7999999999999997
@@ -2949,36 +2764,13 @@
         },
         "result": null
       },
-      "Houston, US": {
-        "date": "2026-12-10",
-        "spill": 21,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 18.706,
-        "corrected_mean": 20.9591,
-        "correction_method": "linear",
-        "correction_params": {
-          "a": 5.136975118612149,
-          "b": 0.8458295606823366
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 8.68,
-          "gfs": 17.08,
-          "icon": 14.2,
-          "gem": 19.91,
-          "ukmo": 11.66,
-          "hrrr": 17.08,
-          "aifs": 11.4
-        },
-        "result": null
-      },
       "Istanbul, TR": {
-        "date": "2026-12-10",
-        "spill": 10,
+        "date": "2026-12-11",
+        "spill": 11,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 9.934,
-        "corrected_mean": 10.434,
+        "weighted_mean": 10.64,
+        "corrected_mean": 11.14,
         "correction_method": "median",
         "correction_params": {
           "c": 0.5
@@ -2992,12 +2784,12 @@
         "result": null
       },
       "Jeddah, SA": {
-        "date": "2026-12-10",
-        "spill": 28,
+        "date": "2026-12-11",
+        "spill": 29,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 27.719,
-        "corrected_mean": 27.919,
+        "weighted_mean": 28.533,
+        "corrected_mean": 28.733,
         "correction_method": "additive",
         "correction_params": {
           "c": 0.19999999999999896
@@ -3008,15 +2800,15 @@
           "ukmo": 19.74,
           "aifs": 34.6
         },
-        "result": "LOSS"
+        "result": null
       },
       "Jinan, CN": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "spill": 3,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 3.659,
-        "corrected_mean": 2.959,
+        "weighted_mean": 3.358,
+        "corrected_mean": 2.658,
         "correction_method": "additive",
         "correction_params": {
           "c": -0.6999999999999993
@@ -3025,12 +2817,12 @@
         "result": null
       },
       "Karachi, PK": {
-        "date": "2026-12-10",
-        "spill": 26,
+        "date": "2026-12-11",
+        "spill": 28,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 28.453,
-        "corrected_mean": 25.6218,
+        "weighted_mean": 29.752,
+        "corrected_mean": 27.9402,
         "correction_method": "linear",
         "correction_params": {
           "a": -25.159400544959066,
@@ -3041,15 +2833,15 @@
           "gfs": 29.24,
           "icon": 45.2
         },
-        "result": "LOSS"
+        "result": null
       },
       "Kuala Lumpur, MY": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "spill": 34,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 33.224,
-        "corrected_mean": 34.0331,
+        "weighted_mean": 32.215,
+        "corrected_mean": 33.673,
         "correction_method": "linear",
         "correction_params": {
           "a": 22.17556623198351,
@@ -3061,57 +2853,15 @@
           "ukmo": 35.93,
           "aifs": 15.0
         },
-        "result": "WIN"
-      },
-      "London, UK": {
-        "date": "2026-12-10",
-        "spill": 13,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 12.476,
-        "corrected_mean": 13.126,
-        "correction_method": "median",
-        "correction_params": {
-          "c": 0.6499999999999986
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 11.64,
-          "gfs": 22.96,
-          "icon": 19.93,
-          "gem": 17.34,
-          "ukmo": 19.61,
-          "aifs": 8.52
-        },
-        "result": null
-      },
-      "Los Angeles, US": {
-        "date": "2026-12-10",
-        "spill": 24,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 24.712,
-        "corrected_mean": 24.2922,
-        "correction_method": "linear",
-        "correction_params": {
-          "a": 12.458563931179595,
-          "b": 0.4788637207575196
-        },
-        "remaining_weights": {
-          "gfs": 29.55,
-          "gem": 19.32,
-          "ukmo": 16.31,
-          "jma": 5.27,
-          "hrrr": 29.55
-        },
         "result": null
       },
       "Lucknow, IN": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "spill": 26,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 25.274,
-        "corrected_mean": 25.9265,
+        "weighted_mean": 25.881,
+        "corrected_mean": 26.4821,
         "correction_method": "linear",
         "correction_params": {
           "a": 2.792427398603124,
@@ -3123,35 +2873,15 @@
           "ukmo": 22.14,
           "aifs": 36.13
         },
-        "result": "WIN"
-      },
-      "Madrid, ES": {
-        "date": "2026-12-10",
-        "spill": 13,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 11.608,
-        "corrected_mean": 12.633,
-        "correction_method": "additive",
-        "correction_params": {
-          "c": 1.0249999999999997
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 20.36,
-          "gfs": 18.84,
-          "icon": 19.68,
-          "ukmo": 27.06,
-          "jma": 14.06
-        },
         "result": null
       },
       "Manila, PH": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "spill": 33,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 32.515,
-        "corrected_mean": 33.3241,
+        "weighted_mean": 32.207,
+        "corrected_mean": 33.0161,
         "correction_method": "additive",
         "correction_params": {
           "c": 0.8090909090909086
@@ -3162,75 +2892,15 @@
           "ukmo": 38.01,
           "jma": 17.73
         },
-        "result": "WIN"
-      },
-      "Mexico City, MX": {
-        "date": "2026-12-10",
-        "spill": 21,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 21.157,
-        "corrected_mean": 21.357,
-        "correction_method": "median",
-        "correction_params": {
-          "c": 0.1999999999999993
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 20.99,
-          "gfs": 19.29,
-          "icon": 21.27,
-          "gem": 6.29,
-          "ukmo": 16.3,
-          "aifs": 15.86
-        },
-        "result": null
-      },
-      "Miami, US": {
-        "date": "2026-12-10",
-        "spill": 31,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 29.888,
-        "corrected_mean": 30.548,
-        "correction_method": "median",
-        "correction_params": {
-          "c": 0.6600000000000001
-        },
-        "remaining_weights": {
-          "gfs": 20.79,
-          "gem": 16.85,
-          "ukmo": 28.94,
-          "jma": 12.63,
-          "hrrr": 20.79
-        },
-        "result": null
-      },
-      "Milan, IT": {
-        "date": "2026-12-10",
-        "spill": 13,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 9.427,
-        "corrected_mean": 13.1273,
-        "correction_method": "linear",
-        "correction_params": {
-          "a": 5.005141686318474,
-          "b": 0.8615868352211955
-        },
-        "remaining_weights": {
-          "icon": 37.81,
-          "gem": 36.2,
-          "ukmo": 26.0
-        },
         "result": null
       },
       "Moscow, RU": {
-        "date": "2026-12-10",
-        "spill": -4,
+        "date": "2026-12-11",
+        "spill": -5,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": -4.202,
-        "corrected_mean": -3.852,
+        "weighted_mean": -5.406,
+        "corrected_mean": -5.056,
         "correction_method": "median",
         "correction_params": {
           "c": 0.34999999999999964
@@ -3245,84 +2915,13 @@
         },
         "result": null
       },
-      "Munich, DE": {
-        "date": "2026-12-10",
-        "spill": 7,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 6.485,
-        "corrected_mean": 6.9968,
-        "correction_method": "multiplicative",
-        "correction_params": {
-          "k": 1.0789215200690312
-        },
-        "remaining_weights": {
-          "gem": 100.0
-        },
-        "result": null
-      },
-      "New York, US": {
-        "date": "2026-12-10",
-        "spill": 10,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 10.245,
-        "corrected_mean": 10.245,
-        "correction_method": "baseline",
-        "correction_params": {},
-        "remaining_weights": {
-          "ecmwf_ifs": 9.72,
-          "gfs": 15.49,
-          "icon": 18.81,
-          "gem": 8.85,
-          "ukmo": 16.18,
-          "jma": 15.47,
-          "hrrr": 15.49
-        },
-        "result": null
-      },
-      "Panama City, PA": {
-        "date": "2026-12-10",
-        "spill": 34,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 32.042,
-        "corrected_mean": 33.542,
-        "correction_method": "median",
-        "correction_params": {
-          "c": 1.5
-        },
-        "remaining_weights": {
-          "gfs": 15.02,
-          "icon": 38.94,
-          "gem": 27.96,
-          "ukmo": 18.08
-        },
-        "result": null
-      },
-      "Paris, FR": {
-        "date": "2026-12-10",
-        "spill": 12,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 11.616,
-        "corrected_mean": 11.616,
-        "correction_method": "baseline",
-        "correction_params": {},
-        "remaining_weights": {
-          "gfs": 43.16,
-          "icon": 23.69,
-          "gem": 33.14
-        },
-        "result": null
-      },
       "Qingdao, CN": {
-        "date": "2026-12-10",
-        "spill": 5,
+        "date": "2026-12-11",
+        "spill": 4,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 4.087,
-        "corrected_mean": 5.1052,
+        "weighted_mean": 2.561,
+        "corrected_mean": 3.5792,
         "correction_method": "additive",
         "correction_params": {
           "c": 1.018181818181818
@@ -3334,70 +2933,15 @@
           "gem": 19.08,
           "ukmo": 20.39
         },
-        "result": "LOSS"
-      },
-      "San Francisco, US": {
-        "date": "2026-12-10",
-        "spill": 15,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 13.712,
-        "corrected_mean": 14.692,
-        "correction_method": "median",
-        "correction_params": {
-          "c": 0.9800000000000004
-        },
-        "remaining_weights": {
-          "ukmo": 38.85,
-          "aifs": 61.15
-        },
-        "result": null
-      },
-      "Sao Paulo, BR": {
-        "date": "2026-12-10",
-        "spill": 29,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 27.977,
-        "corrected_mean": 28.5586,
-        "correction_method": "linear",
-        "correction_params": {
-          "a": 0.48792539090535314,
-          "b": 1.0033479503657023
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 36.54,
-          "icon": 22.94,
-          "aifs": 40.53
-        },
-        "result": null
-      },
-      "Seattle, US": {
-        "date": "2026-12-10",
-        "spill": 13,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 12.49,
-        "corrected_mean": 13.0467,
-        "correction_method": "additive",
-        "correction_params": {
-          "c": 0.5566666666666661
-        },
-        "remaining_weights": {
-          "ecmwf_ifs": 10.63,
-          "gfs": 37.16,
-          "ukmo": 15.06,
-          "hrrr": 37.16
-        },
         "result": null
       },
       "Seoul (Incheon), KR": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "spill": 2,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 6.307,
-        "corrected_mean": 1.6945,
+        "weighted_mean": 6.424,
+        "corrected_mean": 1.8415,
         "correction_method": "linear",
         "correction_params": {
           "a": -6.225986944358098,
@@ -3409,15 +2953,15 @@
           "gem": 20.22,
           "aifs": 18.38
         },
-        "result": "LOSS"
+        "result": null
       },
       "Shanghai, CN": {
-        "date": "2026-12-10",
-        "spill": -2,
+        "date": "2026-12-11",
+        "spill": 1,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 9.181,
-        "corrected_mean": -2.091,
+        "weighted_mean": 11.182,
+        "corrected_mean": 1.1537,
         "correction_method": "linear",
         "correction_params": {
           "a": -16.978574650428488,
@@ -3426,15 +2970,15 @@
         "remaining_weights": {
           "ukmo": 100.0
         },
-        "result": "LOSS"
+        "result": null
       },
       "Shenzhen, CN": {
-        "date": "2026-12-10",
-        "spill": 21,
+        "date": "2026-12-11",
+        "spill": 18,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 20.431,
-        "corrected_mean": 20.731,
+        "weighted_mean": 17.307,
+        "corrected_mean": 17.607,
         "correction_method": "median",
         "correction_params": {
           "c": 0.3000000000000007
@@ -3448,12 +2992,12 @@
         "result": null
       },
       "Singapore, SG": {
-        "date": "2026-12-10",
+        "date": "2026-12-11",
         "spill": 33,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 32.205,
-        "corrected_mean": 32.9433,
+        "weighted_mean": 31.994,
+        "corrected_mean": 32.9105,
         "correction_method": "linear",
         "correction_params": {
           "a": 27.937352802637786,
@@ -3466,50 +3010,29 @@
           "ukmo": 26.95,
           "aifs": 20.94
         },
-        "result": "LOSS"
+        "result": null
       },
       "Taipei, TW": {
-        "date": "2026-12-10",
-        "spill": 25,
+        "date": "2026-12-11",
+        "spill": 24,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 21.97,
-        "corrected_mean": 24.57,
+        "weighted_mean": 21.444,
+        "corrected_mean": 24.044,
         "correction_method": "median",
         "correction_params": {
           "c": 2.6000000000000014
         },
         "remaining_weights": {},
-        "result": "LOSS"
-      },
-      "Tel Aviv, IL": {
-        "date": "2026-12-10",
-        "spill": 16,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 16.306,
-        "corrected_mean": 15.506,
-        "correction_method": "median",
-        "correction_params": {
-          "c": -0.8000000000000007
-        },
-        "remaining_weights": {
-          "gfs": 18.94,
-          "icon": 19.84,
-          "gem": 21.78,
-          "ukmo": 8.71,
-          "jma": 15.19,
-          "aifs": 15.54
-        },
         "result": null
       },
       "Tokyo, JP": {
-        "date": "2026-12-10",
-        "spill": 10,
+        "date": "2026-12-11",
+        "spill": 13,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 9.674,
-        "corrected_mean": 9.674,
+        "weighted_mean": 12.594,
+        "corrected_mean": 12.594,
         "correction_method": "baseline",
         "correction_params": {},
         "remaining_weights": {
@@ -3520,51 +3043,15 @@
           "ukmo": 21.09,
           "aifs": 14.33
         },
-        "result": "WIN"
-      },
-      "Toronto, CA": {
-        "date": "2026-12-10",
-        "spill": 7,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 7.08,
-        "corrected_mean": 7.08,
-        "correction_method": "baseline",
-        "correction_params": {},
-        "remaining_weights": {
-          "ecmwf_ifs": 17.68,
-          "gfs": 30.42,
-          "icon": 19.54,
-          "gem": 13.19,
-          "ukmo": 19.17
-        },
-        "result": null
-      },
-      "Warsaw, PL": {
-        "date": "2026-12-10",
-        "spill": 3,
-        "today_source": "bma_mean_fallback",
-        "providers_used": [],
-        "weighted_mean": 3.173,
-        "corrected_mean": 3.173,
-        "correction_method": "baseline",
-        "correction_params": {},
-        "remaining_weights": {
-          "ecmwf_ifs": 10.73,
-          "gfs": 11.72,
-          "icon": 29.48,
-          "gem": 24.35,
-          "ukmo": 23.71
-        },
         "result": null
       },
       "Wellington, NZ": {
-        "date": "2026-12-10",
-        "spill": 21,
+        "date": "2026-12-11",
+        "spill": 20,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 19.335,
-        "corrected_mean": 20.5518,
+        "weighted_mean": 18.649,
+        "corrected_mean": 19.8226,
         "correction_method": "multiplicative",
         "correction_params": {
           "k": 1.06292997706789
@@ -3575,15 +3062,15 @@
           "gem": 19.1,
           "ukmo": 27.69
         },
-        "result": "WIN"
+        "result": null
       },
       "Wuhan, CN": {
-        "date": "2026-12-10",
-        "spill": 9,
+        "date": "2026-12-11",
+        "spill": 11,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 8.43,
-        "corrected_mean": 9.13,
+        "weighted_mean": 10.725,
+        "corrected_mean": 11.425,
         "correction_method": "median",
         "correction_params": {
           "c": 0.6999999999999993
@@ -3593,15 +3080,15 @@
           "ukmo": 34.5,
           "aifs": 40.23
         },
-        "result": "WIN"
+        "result": null
       },
       "Zhengzhou, CN": {
-        "date": "2026-12-10",
-        "spill": 12,
+        "date": "2026-12-11",
+        "spill": 7,
         "today_source": "bma_mean_fallback",
         "providers_used": [],
-        "weighted_mean": 11.25,
-        "corrected_mean": 12.35,
+        "weighted_mean": 5.715,
+        "corrected_mean": 6.815,
         "correction_method": "median",
         "correction_params": {
           "c": 1.1000000000000014
@@ -127915,32 +127402,13 @@
     {
       "city": "Amsterdam, NL",
       "date": "2026-12-10",
-      "weighted_mean": 11.051,
+      "weighted_mean": 10.951,
       "correction_method": "median",
-      "correction": 11.801,
-      "corrected_mean": 11.801,
+      "correction": 11.701,
+      "corrected_mean": 11.701,
       "spill": 12,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
-      "market_unit": "C",
-      "result": null,
-      "plain_mean": null,
-      "plain_mean_spill": null,
-      "plain_mean_result": null,
-      "today_source": "bma_mean_fallback",
-      "providers_used": []
-    },
-    {
-      "city": "Ankara, TR",
-      "date": "2026-12-10",
-      "weighted_mean": 1.81,
-      "correction_method": "additive",
-      "correction": 2.485,
-      "corrected_mean": 2.485,
-      "spill": 2,
-      "resolved": 3.0,
-      "resolved_bucket": "3.0°C",
+      "resolved": 11.0,
+      "resolved_bucket": "11.0°C",
       "market_type": "point",
       "market_unit": "C",
       "result": "LOSS",
@@ -127951,18 +127419,37 @@
       "providers_used": []
     },
     {
+      "city": "Ankara, TR",
+      "date": "2026-12-10",
+      "weighted_mean": 2.11,
+      "correction_method": "additive",
+      "correction": 2.785,
+      "corrected_mean": 2.785,
+      "spill": 3,
+      "resolved": 3.0,
+      "resolved_bucket": "3.0°C",
+      "market_type": "point",
+      "market_unit": "C",
+      "result": "WIN",
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
       "city": "Atlanta, US",
       "date": "2026-12-10",
-      "weighted_mean": 12.953,
+      "weighted_mean": 13.053,
       "correction_method": "linear",
-      "correction": 24.1183,
-      "corrected_mean": 24.1183,
+      "correction": 24.1698,
+      "corrected_mean": 24.1698,
       "spill": 24,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 14.72,
+      "resolved_bucket": "58-59°F",
+      "market_type": "point",
       "market_unit": "F",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -127972,16 +127459,16 @@
     {
       "city": "Austin, US",
       "date": "2026-12-10",
-      "weighted_mean": 19.297,
+      "weighted_mean": 19.497,
       "correction_method": "additive",
-      "correction": 20.2295,
-      "corrected_mean": 20.2295,
+      "correction": 20.4295,
+      "corrected_mean": 20.4295,
       "spill": 20,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 20.28,
+      "resolved_bucket": "68-69°F",
+      "market_type": "point",
       "market_unit": "F",
-      "result": null,
+      "result": "WIN",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128010,16 +127497,16 @@
     {
       "city": "Buenos Aires, AR",
       "date": "2026-12-10",
-      "weighted_mean": 28.966,
+      "weighted_mean": 29.066,
       "correction_method": "multiplicative",
-      "correction": 30.6196,
-      "corrected_mean": 30.6196,
+      "correction": 30.7253,
+      "corrected_mean": 30.7253,
       "spill": 31,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 29.0,
+      "resolved_bucket": "29.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128048,16 +127535,16 @@
     {
       "city": "Cape Town, ZA",
       "date": "2026-12-10",
-      "weighted_mean": 35.688,
+      "weighted_mean": 35.288,
       "correction_method": "linear",
-      "correction": 38.0324,
-      "corrected_mean": 38.0324,
+      "correction": 37.5844,
+      "corrected_mean": 37.5844,
       "spill": 38,
       "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved_bucket": "36°C or higher",
+      "market_type": "threshold",
       "market_unit": "C",
-      "result": null,
+      "result": "WIN",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128086,16 +127573,16 @@
     {
       "city": "Chicago, US",
       "date": "2026-12-10",
-      "weighted_mean": 5.884,
+      "weighted_mean": 6.084,
       "correction_method": "median",
-      "correction": 5.419,
-      "corrected_mean": 5.419,
-      "spill": 5,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "correction": 5.619,
+      "corrected_mean": 5.619,
+      "spill": 6,
+      "resolved": 6.94,
+      "resolved_bucket": "44-45°F",
+      "market_type": "point",
       "market_unit": "F",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128124,16 +127611,16 @@
     {
       "city": "Dallas, US",
       "date": "2026-12-10",
-      "weighted_mean": 16.521,
+      "weighted_mean": 16.721,
       "correction_method": "linear",
-      "correction": 12.225,
-      "corrected_mean": 12.225,
+      "correction": 12.4576,
+      "corrected_mean": 12.4576,
       "spill": 12,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 16.94,
+      "resolved_bucket": "62-63°F",
+      "market_type": "point",
       "market_unit": "F",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128143,16 +127630,16 @@
     {
       "city": "Denver, US",
       "date": "2026-12-10",
-      "weighted_mean": 10.457,
+      "weighted_mean": 11.057,
       "correction_method": "median",
-      "correction": 11.857,
-      "corrected_mean": 11.857,
+      "correction": 12.457,
+      "corrected_mean": 12.457,
       "spill": 12,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 13.61,
+      "resolved_bucket": "56-57°F",
+      "market_type": "point",
       "market_unit": "F",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128186,11 +127673,11 @@
       "correction": 0.0607,
       "corrected_mean": 0.0607,
       "spill": 0,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 1.0,
+      "resolved_bucket": "1.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128205,11 +127692,11 @@
       "correction": 22.923,
       "corrected_mean": 22.923,
       "spill": 23,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 22.0,
+      "resolved_bucket": "22.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128219,16 +127706,16 @@
     {
       "city": "Houston, US",
       "date": "2026-12-10",
-      "weighted_mean": 18.706,
+      "weighted_mean": 19.306,
       "correction_method": "linear",
-      "correction": 20.9591,
-      "corrected_mean": 20.9591,
+      "correction": 21.4666,
+      "corrected_mean": 21.4666,
       "spill": 21,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 20.28,
+      "resolved_bucket": "68-69°F",
+      "market_type": "point",
       "market_unit": "F",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128238,16 +127725,16 @@
     {
       "city": "Istanbul, TR",
       "date": "2026-12-10",
-      "weighted_mean": 9.934,
+      "weighted_mean": 10.034,
       "correction_method": "median",
-      "correction": 10.434,
-      "corrected_mean": 10.434,
-      "spill": 10,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "correction": 10.534,
+      "corrected_mean": 10.534,
+      "spill": 11,
+      "resolved": 11.0,
+      "resolved_bucket": "11.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "WIN",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128257,10 +127744,10 @@
     {
       "city": "Jeddah, SA",
       "date": "2026-12-10",
-      "weighted_mean": 27.719,
+      "weighted_mean": 27.619,
       "correction_method": "additive",
-      "correction": 27.919,
-      "corrected_mean": 27.919,
+      "correction": 27.819,
+      "corrected_mean": 27.819,
       "spill": 28,
       "resolved": 29.0,
       "resolved_bucket": "29.0°C",
@@ -128333,16 +127820,16 @@
     {
       "city": "London, UK",
       "date": "2026-12-10",
-      "weighted_mean": 12.476,
+      "weighted_mean": 12.276,
       "correction_method": "median",
-      "correction": 13.126,
-      "corrected_mean": 13.126,
+      "correction": 12.926,
+      "corrected_mean": 12.926,
       "spill": 13,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 13.0,
+      "resolved_bucket": "13.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "WIN",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128352,16 +127839,16 @@
     {
       "city": "Los Angeles, US",
       "date": "2026-12-10",
-      "weighted_mean": 24.712,
+      "weighted_mean": 24.612,
       "correction_method": "linear",
-      "correction": 24.2922,
-      "corrected_mean": 24.2922,
+      "correction": 24.2444,
+      "corrected_mean": 24.2444,
       "spill": 24,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 26.94,
+      "resolved_bucket": "80-81°F",
+      "market_type": "point",
       "market_unit": "F",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128395,11 +127882,11 @@
       "correction": 12.633,
       "corrected_mean": 12.633,
       "spill": 13,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 13.0,
+      "resolved_bucket": "13.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "WIN",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128428,16 +127915,16 @@
     {
       "city": "Mexico City, MX",
       "date": "2026-12-10",
-      "weighted_mean": 21.157,
+      "weighted_mean": 21.152,
       "correction_method": "median",
-      "correction": 21.357,
-      "corrected_mean": 21.357,
+      "correction": 21.352,
+      "corrected_mean": 21.352,
       "spill": 21,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 22.0,
+      "resolved_bucket": "22.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128447,16 +127934,16 @@
     {
       "city": "Miami, US",
       "date": "2026-12-10",
-      "weighted_mean": 29.888,
+      "weighted_mean": 29.988,
       "correction_method": "median",
-      "correction": 30.548,
-      "corrected_mean": 30.548,
+      "correction": 30.648,
+      "corrected_mean": 30.648,
       "spill": 31,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 30.28,
+      "resolved_bucket": "86-87°F",
+      "market_type": "point",
       "market_unit": "F",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128466,16 +127953,16 @@
     {
       "city": "Milan, IT",
       "date": "2026-12-10",
-      "weighted_mean": 9.427,
+      "weighted_mean": 10.027,
       "correction_method": "linear",
-      "correction": 13.1273,
-      "corrected_mean": 13.1273,
-      "spill": 13,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "correction": 13.6443,
+      "corrected_mean": 13.6443,
+      "spill": 14,
+      "resolved": 10.0,
+      "resolved_bucket": "10.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128490,11 +127977,11 @@
       "correction": -3.852,
       "corrected_mean": -3.852,
       "spill": -4,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 5.0,
+      "resolved_bucket": "5.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128504,16 +127991,16 @@
     {
       "city": "Munich, DE",
       "date": "2026-12-10",
-      "weighted_mean": 6.485,
+      "weighted_mean": 6.185,
       "correction_method": "multiplicative",
-      "correction": 6.9968,
-      "corrected_mean": 6.9968,
+      "correction": 6.6731,
+      "corrected_mean": 6.6731,
       "spill": 7,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 8.0,
+      "resolved_bucket": "8.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128523,10 +128010,10 @@
     {
       "city": "New York, US",
       "date": "2026-12-10",
-      "weighted_mean": 10.245,
+      "weighted_mean": 10.445,
       "correction_method": "baseline",
-      "correction": 10.245,
-      "corrected_mean": 10.245,
+      "correction": 10.445,
+      "corrected_mean": 10.445,
       "spill": 10,
       "resolved": null,
       "resolved_bucket": null,
@@ -128542,16 +128029,16 @@
     {
       "city": "Panama City, PA",
       "date": "2026-12-10",
-      "weighted_mean": 32.042,
+      "weighted_mean": 31.542,
       "correction_method": "median",
-      "correction": 33.542,
-      "corrected_mean": 33.542,
-      "spill": 34,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "correction": 33.042,
+      "corrected_mean": 33.042,
+      "spill": 33,
+      "resolved": 32.0,
+      "resolved_bucket": "32.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128566,11 +128053,11 @@
       "correction": 11.616,
       "corrected_mean": 11.616,
       "spill": 12,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 12.0,
+      "resolved_bucket": "12.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "WIN",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128599,11 +128086,11 @@
     {
       "city": "San Francisco, US",
       "date": "2026-12-10",
-      "weighted_mean": 13.712,
+      "weighted_mean": 13.112,
       "correction_method": "median",
-      "correction": 14.692,
-      "corrected_mean": 14.692,
-      "spill": 15,
+      "correction": 14.092,
+      "corrected_mean": 14.092,
+      "spill": 14,
       "resolved": null,
       "resolved_bucket": null,
       "market_type": null,
@@ -128618,16 +128105,16 @@
     {
       "city": "Sao Paulo, BR",
       "date": "2026-12-10",
-      "weighted_mean": 27.977,
+      "weighted_mean": 28.177,
       "correction_method": "linear",
-      "correction": 28.5586,
-      "corrected_mean": 28.5586,
+      "correction": 28.7593,
+      "corrected_mean": 28.7593,
       "spill": 29,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 26.0,
+      "resolved_bucket": "26.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128637,16 +128124,16 @@
     {
       "city": "Seattle, US",
       "date": "2026-12-10",
-      "weighted_mean": 12.49,
+      "weighted_mean": 12.889,
       "correction_method": "additive",
-      "correction": 13.0467,
-      "corrected_mean": 13.0467,
+      "correction": 13.4457,
+      "corrected_mean": 13.4457,
       "spill": 13,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 14.72,
+      "resolved_bucket": "58-59°F",
+      "market_type": "point",
       "market_unit": "F",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128699,11 +128186,11 @@
       "correction": 20.731,
       "corrected_mean": 20.731,
       "spill": 21,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 20.0,
+      "resolved_bucket": "20.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128751,16 +128238,16 @@
     {
       "city": "Tel Aviv, IL",
       "date": "2026-12-10",
-      "weighted_mean": 16.306,
+      "weighted_mean": 16.206,
       "correction_method": "median",
-      "correction": 15.506,
-      "corrected_mean": 15.506,
-      "spill": 16,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "correction": 15.406,
+      "corrected_mean": 15.406,
+      "spill": 15,
+      "resolved": 16.0,
+      "resolved_bucket": "16.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128789,16 +128276,16 @@
     {
       "city": "Toronto, CA",
       "date": "2026-12-10",
-      "weighted_mean": 7.08,
+      "weighted_mean": 7.28,
       "correction_method": "baseline",
-      "correction": 7.08,
-      "corrected_mean": 7.08,
+      "correction": 7.28,
+      "corrected_mean": 7.28,
       "spill": 7,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 9.0,
+      "resolved_bucket": "9.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128808,16 +128295,16 @@
     {
       "city": "Warsaw, PL",
       "date": "2026-12-10",
-      "weighted_mean": 3.173,
+      "weighted_mean": 3.073,
       "correction_method": "baseline",
-      "correction": 3.173,
-      "corrected_mean": 3.173,
+      "correction": 3.073,
+      "corrected_mean": 3.073,
       "spill": 3,
-      "resolved": null,
-      "resolved_bucket": null,
-      "market_type": null,
+      "resolved": 4.0,
+      "resolved_bucket": "4.0°C",
+      "market_type": "point",
       "market_unit": "C",
-      "result": null,
+      "result": "LOSS",
       "plain_mean": null,
       "plain_mean_spill": null,
       "plain_mean_result": null,
@@ -128870,6 +128357,481 @@
       "correction": 12.35,
       "corrected_mean": 12.35,
       "spill": 12,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Ankara, TR",
+      "date": "2026-12-11",
+      "weighted_mean": 2.416,
+      "correction_method": "additive",
+      "correction": 3.091,
+      "corrected_mean": 3.091,
+      "spill": 3,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Beijing, CN",
+      "date": "2026-12-11",
+      "weighted_mean": -1.9,
+      "correction_method": "linear",
+      "correction": 2.5599,
+      "corrected_mean": 2.5599,
+      "spill": 3,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Busan, KR",
+      "date": "2026-12-11",
+      "weighted_mean": 11.187,
+      "correction_method": "additive",
+      "correction": 12.5961,
+      "corrected_mean": 12.5961,
+      "spill": 13,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Chengdu, CN",
+      "date": "2026-12-11",
+      "weighted_mean": 11.193,
+      "correction_method": "additive",
+      "correction": 12.233,
+      "corrected_mean": 12.233,
+      "spill": 12,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Chongqing, CN",
+      "date": "2026-12-11",
+      "weighted_mean": 13.435,
+      "correction_method": "additive",
+      "correction": 15.185,
+      "corrected_mean": 15.185,
+      "spill": 15,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Guangzhou, CN",
+      "date": "2026-12-11",
+      "weighted_mean": 17.726,
+      "correction_method": "additive",
+      "correction": 19.836,
+      "corrected_mean": 19.836,
+      "spill": 20,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Hong Kong, HK",
+      "date": "2026-12-11",
+      "weighted_mean": 18.9,
+      "correction_method": "additive",
+      "correction": 19.7,
+      "corrected_mean": 19.7,
+      "spill": 20,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Istanbul, TR",
+      "date": "2026-12-11",
+      "weighted_mean": 10.64,
+      "correction_method": "median",
+      "correction": 11.14,
+      "corrected_mean": 11.14,
+      "spill": 11,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Jeddah, SA",
+      "date": "2026-12-11",
+      "weighted_mean": 28.533,
+      "correction_method": "additive",
+      "correction": 28.733,
+      "corrected_mean": 28.733,
+      "spill": 29,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Jinan, CN",
+      "date": "2026-12-11",
+      "weighted_mean": 3.358,
+      "correction_method": "additive",
+      "correction": 2.658,
+      "corrected_mean": 2.658,
+      "spill": 3,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Karachi, PK",
+      "date": "2026-12-11",
+      "weighted_mean": 29.752,
+      "correction_method": "linear",
+      "correction": 27.9402,
+      "corrected_mean": 27.9402,
+      "spill": 28,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Kuala Lumpur, MY",
+      "date": "2026-12-11",
+      "weighted_mean": 32.215,
+      "correction_method": "linear",
+      "correction": 33.673,
+      "corrected_mean": 33.673,
+      "spill": 34,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Lucknow, IN",
+      "date": "2026-12-11",
+      "weighted_mean": 25.881,
+      "correction_method": "linear",
+      "correction": 26.4821,
+      "corrected_mean": 26.4821,
+      "spill": 26,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Manila, PH",
+      "date": "2026-12-11",
+      "weighted_mean": 32.207,
+      "correction_method": "additive",
+      "correction": 33.0161,
+      "corrected_mean": 33.0161,
+      "spill": 33,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Moscow, RU",
+      "date": "2026-12-11",
+      "weighted_mean": -5.406,
+      "correction_method": "median",
+      "correction": -5.056,
+      "corrected_mean": -5.056,
+      "spill": -5,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Qingdao, CN",
+      "date": "2026-12-11",
+      "weighted_mean": 2.561,
+      "correction_method": "additive",
+      "correction": 3.5792,
+      "corrected_mean": 3.5792,
+      "spill": 4,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Seoul (Incheon), KR",
+      "date": "2026-12-11",
+      "weighted_mean": 6.424,
+      "correction_method": "linear",
+      "correction": 1.8415,
+      "corrected_mean": 1.8415,
+      "spill": 2,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Shanghai, CN",
+      "date": "2026-12-11",
+      "weighted_mean": 11.182,
+      "correction_method": "linear",
+      "correction": 1.1537,
+      "corrected_mean": 1.1537,
+      "spill": 1,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Shenzhen, CN",
+      "date": "2026-12-11",
+      "weighted_mean": 17.307,
+      "correction_method": "median",
+      "correction": 17.607,
+      "corrected_mean": 17.607,
+      "spill": 18,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Singapore, SG",
+      "date": "2026-12-11",
+      "weighted_mean": 31.994,
+      "correction_method": "linear",
+      "correction": 32.9105,
+      "corrected_mean": 32.9105,
+      "spill": 33,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Taipei, TW",
+      "date": "2026-12-11",
+      "weighted_mean": 21.444,
+      "correction_method": "median",
+      "correction": 24.044,
+      "corrected_mean": 24.044,
+      "spill": 24,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Tokyo, JP",
+      "date": "2026-12-11",
+      "weighted_mean": 12.594,
+      "correction_method": "baseline",
+      "correction": 12.594,
+      "corrected_mean": 12.594,
+      "spill": 13,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Wellington, NZ",
+      "date": "2026-12-11",
+      "weighted_mean": 18.649,
+      "correction_method": "multiplicative",
+      "correction": 19.8226,
+      "corrected_mean": 19.8226,
+      "spill": 20,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Wuhan, CN",
+      "date": "2026-12-11",
+      "weighted_mean": 10.725,
+      "correction_method": "median",
+      "correction": 11.425,
+      "corrected_mean": 11.425,
+      "spill": 11,
+      "resolved": null,
+      "resolved_bucket": null,
+      "market_type": null,
+      "market_unit": "C",
+      "result": null,
+      "plain_mean": null,
+      "plain_mean_spill": null,
+      "plain_mean_result": null,
+      "today_source": "bma_mean_fallback",
+      "providers_used": []
+    },
+    {
+      "city": "Zhengzhou, CN",
+      "date": "2026-12-11",
+      "weighted_mean": 5.715,
+      "correction_method": "median",
+      "correction": 6.815,
+      "corrected_mean": 6.815,
+      "spill": 7,
       "resolved": null,
       "resolved_bucket": null,
       "market_type": null,
