@@ -7,9 +7,9 @@ Generert: 2026-12-12
 Dager kjørt: 90
 
 📊 PER-STRATEGI RESULTATER (KUMULATIV):
-   🎯 Sigma (μ−kσ): V:1012 T:3360  (23.1%)
-   🧪 Modifisert:   V:1202 T:3170  (27.5%)
-   📊 Mean-basert:  V:1421 T:2951  (32.5%)
+   🎯 Sigma (μ−kσ): V:1016 T:3360  (23.2%)
+   🧪 Modifisert:   V:1206 T:3170  (27.6%)
+   📊 Mean-basert:  V:1424 T:2952  (32.5%)
 
 🏙️ PER-BY 3-STRATEGI W/L (KUMULATIV, MIN-SAMPLE):
    By                                      Sigma       Modifisert             Mean
@@ -39,8 +39,8 @@ Dager kjørt: 90
    Los Angeles, US              13W/75L (14.8%, n=88) 15W/73L (17.0%, n=88) 21W/67L (23.9%, n=88)
    Lucknow, IN                  36W/53L (40.4%, n=89) 48W/41L (53.9%, n=89) 44W/45L (49.4%, n=89)
    Madrid, ES                   12W/77L (13.5%, n=89) 29W/60L (32.6%, n=89) 23W/66L (25.8%, n=89)
-   Manila, PH                   32W/56L (36.4%, n=88) 30W/58L (34.1%, n=88) 32W/56L (36.4%, n=88)
-   Mexico City, MX              37W/50L (42.5%, n=87) 38W/49L (43.7%, n=87) 28W/59L (32.2%, n=87)
+   Manila, PH                   34W/56L (37.8%, n=90) 32W/58L (35.6%, n=90) 34W/56L (37.8%, n=90)
+   Mexico City, MX              39W/50L (43.8%, n=89) 40W/49L (44.9%, n=89) 29W/60L (32.6%, n=89)
    Miami, US                    28W/61L (31.5%, n=89) 22W/67L (24.7%, n=89) 17W/72L (19.1%, n=89)
    Milan, IT                    20W/70L (22.2%, n=90) 14W/76L (15.6%, n=90) 27W/63L (30.0%, n=90)
    Moscow, RU                   22W/67L (24.7%, n=89) 26W/63L (29.2%, n=89) 16W/73L (18.0%, n=89)
@@ -93,8 +93,8 @@ Dager kjørt: 90
    Los Angeles, US                     ✅        ❌        ❌        68-69°F
    Lucknow, IN                         ⏳        ⏳        ⏳              —
    Madrid, ES                          ⏳        ⏳        ⏳              —
-   Manila, PH                          ⏳        ⏳        ⏳              —
-   Mexico City, MX                     ⏳        ⏳        ⏳              —
+   Manila, PH                          ✅        ✅        ✅         33.0°C
+   Mexico City, MX                     ✅        ✅        ✅         22.0°C
    Miami, US                           ⏳        ⏳        ⏳              —
    Milan, IT                           ✅        ✅        ✅  9°C or higher
    Moscow, RU                          ⏳        ⏳        ⏳              —
@@ -123,7 +123,7 @@ Dager kjørt: 90
 
 🌡️ PEAK vs RESOLUTION — KUMULATIV
 
-   Samples: 5852  ·  Bias (snitt avvik): -0.499°C  ·  MAE: 1.027°C  ·  RMSE: 1.347°C  ·  Std: 1.252°C
+   Samples: 5854  ·  Bias (snitt avvik): -0.499°C  ·  MAE: 1.027°C  ·  RMSE: 1.347°C  ·  Std: 1.252°C
 
    By                         n   Bias °C     MAE    RMSE     Std  Flagg
    Taipei, TW               117     -1.49    1.58    1.81    1.04  
@@ -147,7 +147,7 @@ Dager kjørt: 90
    Amsterdam, NL            122     -0.67    0.76    0.96    0.70  
    Buenos Aires, AR         121     -0.66    1.08    1.29    1.11  
    London, UK               121     -0.66    0.90    1.08    0.85  
-   Mexico City, MX          110     -0.62    1.21    1.42    1.29  
+   Mexico City, MX          111     -0.63    1.21    1.42    1.28  
    Chicago, US              120     -0.61    1.03    1.36    1.22  
    Singapore, SG            117     -0.60    0.93    1.16    1.00  
    Milan, IT                117     -0.60    0.92    1.19    1.03  
@@ -163,7 +163,7 @@ Dager kjørt: 90
    Atlanta, US              121     -0.40    0.99    1.22    1.16  
    Jeddah, SA               118     +0.37    0.84    1.10    1.04  
    Sao Paulo, BR            119     -0.35    1.23    1.57    1.54  
-   Manila, PH               117     -0.33    0.93    1.12    1.08  
+   Manila, PH               118     -0.33    0.93    1.12    1.08  
    Hong Kong, HK            113     -0.32    0.91    1.14    1.09  
    Jinan, CN                  6     +0.32    0.35    0.47    0.39  
    Toronto, CA              119     -0.30    0.84    1.16    1.13  
