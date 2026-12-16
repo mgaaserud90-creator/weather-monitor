@@ -7,9 +7,9 @@ Generert: 2026-12-16
 Dager kjørt: 90
 
 📊 PER-STRATEGI RESULTATER (KUMULATIV):
-   🎯 Sigma (μ−kσ): V:1016 T:3354  (23.2%)
-   🧪 Modifisert:   V:1180 T:3190  (27.0%)
-   📊 Mean-basert:  V:1420 T:2950  (32.5%)
+   🎯 Sigma (μ−kσ): V:1017 T:3355  (23.3%)
+   🧪 Modifisert:   V:1182 T:3190  (27.0%)
+   📊 Mean-basert:  V:1422 T:2950  (32.5%)
 
 🏙️ PER-BY 3-STRATEGI W/L (KUMULATIV, MIN-SAMPLE):
    By                                      Sigma       Modifisert             Mean
@@ -61,7 +61,7 @@ Dager kjørt: 90
    Tokyo, JP                    22W/66L (25.0%, n=88) 28W/60L (31.8%, n=88) 33W/55L (37.5%, n=88)
    Toronto, CA                  10W/78L (11.4%, n=88) 33W/55L (37.5%, n=88) 33W/55L (37.5%, n=88)
    Warsaw, PL                   33W/56L (37.1%, n=89) 27W/62L (30.3%, n=89) 40W/49L (44.9%, n=89)
-   Wellington, NZ               32W/54L (37.2%, n=86) 35W/51L (40.7%, n=86) 37W/49L (43.0%, n=86)
+   Wellington, NZ               33W/55L (37.5%, n=88) 37W/51L (42.0%, n=88) 39W/49L (44.3%, n=88)
    Wuhan, CN                    26W/63L (29.2%, n=89) 28W/61L (31.5%, n=89) 35W/54L (39.3%, n=89)
    Zhengzhou, CN                4W/9L (30.8%, n=13) 3W/10L (23.1%, n=13) 3W/10L (23.1%, n=13)
 
@@ -69,8 +69,10 @@ Dager kjørt: 90
    By                              Sigma Modifisert     Mean         Marked
    Amsterdam, NL                       ⏳        ⏳        ⏳              —
    Ankara, TR                          ⏳        ⏳        ⏳              —
+   Atlanta, US                         ⏳        ⏳        ⏳              —
    Austin, US                          ❌        ✅        ✅        58-59°F
    Beijing, CN                         ⏳        ⏳        ⏳              —
+   Buenos Aires, AR                    ⏳        ⏳        ⏳              —
    Busan, KR                           ⏳        ⏳        ⏳              —
    Cape Town, ZA                       ⏳        ⏳        ⏳              —
    Chengdu, CN                         ⏳        ⏳        ⏳              —
@@ -87,17 +89,22 @@ Dager kjørt: 90
    Jinan, CN                           ⏳        ⏳        ⏳              —
    Karachi, PK                         ⏳        ⏳        ⏳              —
    Kuala Lumpur, MY                    ⏳        ⏳        ⏳              —
+   London, UK                          ⏳        ⏳        ⏳              —
    Los Angeles, US                     ❌        ❌        ❌        74-75°F
    Lucknow, IN                         ⏳        ⏳        ⏳              —
    Madrid, ES                          ⏳        ⏳        ⏳              —
    Manila, PH                          ⏳        ⏳        ⏳              —
    Mexico City, MX                     ❌        ✅        ❌         23.0°C
+   Miami, US                           ⏳        ⏳        ⏳              —
    Milan, IT                           ⏳        ⏳        ⏳              —
    Moscow, RU                          ⏳        ⏳        ⏳              —
    Munich, DE                          ⏳        ⏳        ⏳              —
+   New York, US                        ⏳        ⏳        ⏳              —
+   Panama City, PA                     ⏳        ⏳        ⏳              —
    Paris, FR                           ⏳        ⏳        ⏳              —
    Qingdao, CN                         ⏳        ⏳        ⏳              —
    San Francisco, US                   ❌        ❌        ❌        56-57°F
+   Sao Paulo, BR                       ⏳        ⏳        ⏳              —
    Seattle, US                         ✅        ❌        ✅        48-49°F
    Seoul (Incheon), KR                 ⏳        ⏳        ⏳              —
    Shanghai, CN                        ⏳        ⏳        ⏳              —
@@ -106,8 +113,9 @@ Dager kjørt: 90
    Taipei, TW                          ⏳        ⏳        ⏳              —
    Tel Aviv, IL                        ⏳        ⏳        ⏳              —
    Tokyo, JP                           ⏳        ⏳        ⏳              —
+   Toronto, CA                         ⏳        ⏳        ⏳              —
    Warsaw, PL                          ⏳        ⏳        ⏳              —
-   Wellington, NZ                      ⏳        ⏳        ⏳              —
+   Wellington, NZ                      ✅        ✅        ✅         21.0°C
    Wuhan, CN                           ⏳        ⏳        ⏳              —
    Zhengzhou, CN                       ⏳        ⏳        ⏳              —
 
@@ -115,7 +123,7 @@ Dager kjørt: 90
 
 🌡️ PEAK vs RESOLUTION — KUMULATIV
 
-   Samples: 6023  ·  Bias (snitt avvik): -0.511°C  ·  MAE: 1.036°C  ·  RMSE: 1.380°C  ·  Std: 1.282°C
+   Samples: 6032  ·  Bias (snitt avvik): -0.511°C  ·  MAE: 1.036°C  ·  RMSE: 1.380°C  ·  Std: 1.282°C
 
    By                         n   Bias °C     MAE    RMSE     Std  Flagg
    Taipei, TW               121     -1.50    1.58    1.84    1.07  
@@ -126,18 +134,18 @@ Dager kjørt: 90
    Munich, DE               125     -0.99    1.26    1.60    1.27  
    Zhengzhou, CN             37     -0.96    1.43    1.67    1.38  
    Chengdu, CN              121     -0.92    1.40    1.71    1.44  
-   Wellington, NZ           124     -0.91    1.01    1.23    0.83  
-   Houston, US              123     -0.84    1.06    1.34    1.05  
-   Panama City, PA          118     -0.81    1.08    1.37    1.11  
+   Wellington, NZ           125     -0.91    1.01    1.23    0.82  
+   Houston, US              124     -0.84    1.06    1.34    1.05  
+   Panama City, PA          119     -0.81    1.07    1.36    1.10  
    Warsaw, PL               124     -0.74    0.93    1.20    0.94  
    Paris, FR                125     -0.74    0.98    1.16    0.89  
    Lucknow, IN              119     -0.74    0.91    1.06    0.77  
-   Miami, US                124     -0.73    0.99    1.21    0.97  
+   Miami, US                125     -0.73    0.99    1.21    0.96  
    Seoul (Incheon), KR      122     -0.72    0.96    1.14    0.89  
-   Austin, US               122     -0.69    1.11    1.35    1.16  
+   Austin, US               123     -0.69    1.11    1.34    1.16  
+   Buenos Aires, AR         125     -0.69    1.09    1.31    1.11  
    Cape Town, ZA            121     +0.68    1.15    1.51    1.36  
    London, UK               125     -0.68    0.91    1.08    0.85  
-   Buenos Aires, AR         124     -0.68    1.08    1.29    1.11  
    Amsterdam, NL            126     -0.66    0.75    0.96    0.69  
    Mexico City, MX          114     -0.63    1.20    1.41    1.27  
    Madrid, ES               126     -0.63    0.89    1.10    0.91  
@@ -147,13 +155,13 @@ Dager kjørt: 90
    Milan, IT                119     -0.60    0.93    1.20    1.04  
    Los Angeles, US          120     -0.57    0.97    1.24    1.10  
    Tokyo, JP                121     -0.57    1.10    1.35    1.23  
-   San Francisco, US        121     +0.51    1.15    1.66    1.59  
+   San Francisco, US        122     +0.51    1.15    1.66    1.58  
    Dallas, US               123     -0.50    1.13    1.42    1.34  
    Kuala Lumpur, MY         122     -0.49    1.06    1.42    1.34  
-   New York, US             124     -0.48    0.81    1.01    0.89  
+   New York, US             125     -0.47    0.81    1.00    0.89  
    Helsinki, FI             126     -0.46    0.88    1.70    1.64  
    Shenzhen, CN             121     +0.41    1.11    1.34    1.29  
-   Atlanta, US              123     -0.40    0.98    1.21    1.15  
+   Atlanta, US              124     -0.39    0.97    1.21    1.15  
    Sao Paulo, BR            122     -0.39    1.25    1.58    1.53  
    Jeddah, SA               122     +0.35    0.83    1.09    1.04  
    Manila, PH               121     -0.32    0.91    1.11    1.06  
