@@ -196,9 +196,9 @@ const ALL_CITIES = [
 const ACTUAL_PEAK_DATA = {
   "San Francisco, US": {actual_peak: 16.1, peak_detected_at: "", recommendation: "None", spill: 14},
   "Seattle, US": {actual_peak: 9.1, peak_detected_at: "", recommendation: "None", spill: 9},
-  "Moscow, RU": {actual_peak: 1.2, peak_detected_at: "2026-12-18T20:19:21.571177+00:00", recommendation: "⏳ AVVENT — peak=1.2°C, spill=5°C (gap=3.8°C)", spill: 5},
+  "Moscow, RU": {actual_peak: 1.2, peak_detected_at: "2026-12-18T20:43:13.289229+00:00", recommendation: "⏳ AVVENT — peak=1.2°C, spill=5°C (gap=3.8°C)", spill: 5},
   "Tel Aviv, IL": {actual_peak: 17.3, peak_detected_at: "", recommendation: "None", spill: 17},
-  "Helsinki, FI": {actual_peak: 1.0, peak_detected_at: "", recommendation: "None", spill: 2},
+  "Helsinki, FI": {actual_peak: 1.1, peak_detected_at: "2026-12-18T20:43:35.763807+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=0.9°C)", spill: 2},
   "Ankara, TR": {actual_peak: 5.1, peak_detected_at: "", recommendation: "None", spill: 2},
   "Karachi, PK": {actual_peak: 27.7, peak_detected_at: "", recommendation: "None", spill: 26},
   "Lucknow, IN": {actual_peak: 20.8, peak_detected_at: "", recommendation: "None", spill: 21},
@@ -208,28 +208,28 @@ const ACTUAL_PEAK_DATA = {
   "Jeddah, SA": {actual_peak: 28.2, peak_detected_at: "", recommendation: "None", spill: 25},
   "Denver, US": {actual_peak: 9.3, peak_detected_at: "", recommendation: "None", spill: 7},
   "London, UK": {actual_peak: 10.1, peak_detected_at: "", recommendation: "None", spill: 11},
-  "Amsterdam, NL": {actual_peak: 10.8, peak_detected_at: "2026-12-18T20:19:22.121081+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=0.2°C)", spill: 11},
+  "Amsterdam, NL": {actual_peak: 10.8, peak_detected_at: "2026-12-18T20:43:13.922533+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=0.2°C)", spill: 11},
   "New York, US": {actual_peak: 6.8, peak_detected_at: "", recommendation: "None", spill: 7},
   "Toronto, CA": {actual_peak: 3.0, peak_detected_at: "", recommendation: "None", spill: 3},
-  "Milan, IT": {actual_peak: 6.2, peak_detected_at: "", recommendation: "None", spill: 6},
-  "Madrid, ES": {actual_peak: 11.2, peak_detected_at: "", recommendation: "None", spill: 10},
-  "Warsaw, PL": {actual_peak: 4.3, peak_detected_at: "", recommendation: "None", spill: 4},
+  "Milan, IT": {actual_peak: 6.0, peak_detected_at: "2026-12-18T20:44:06.778863+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=0.0°C)", spill: 6},
+  "Madrid, ES": {actual_peak: 11.2, peak_detected_at: "2026-12-18T20:44:07.480741+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=-1.2°C)", spill: 10},
+  "Warsaw, PL": {actual_peak: 4.3, peak_detected_at: "2026-12-18T20:44:08.115720+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=-0.3°C)", spill: 4},
   "Paris, FR": {actual_peak: 10.3, peak_detected_at: "", recommendation: "None", spill: 11},
   "Buenos Aires, AR": {actual_peak: 30.4, peak_detected_at: "", recommendation: "None", spill: 30},
   "Miami, US": {actual_peak: 24.5, peak_detected_at: "", recommendation: "None", spill: 24},
   "Atlanta, US": {actual_peak: 11.6, peak_detected_at: "", recommendation: "None", spill: 11},
   "Panama City, PA": {actual_peak: 32.4, peak_detected_at: "", recommendation: "None", spill: 33},
   "Sao Paulo, BR": {actual_peak: 28.8, peak_detected_at: "", recommendation: "None", spill: 29},
-  "Munich, DE": {actual_peak: 6.2, peak_detected_at: "", recommendation: "None", spill: 5},
+  "Munich, DE": {actual_peak: 3.9, peak_detected_at: "2026-12-18T20:44:08.803974+00:00", recommendation: "⏳ AVVENT — peak=3.9°C, spill=5°C (gap=1.1°C)", spill: 5},
   "Houston, US": {actual_peak: 16.6, peak_detected_at: "", recommendation: "None", spill: 17},
   "Chicago, US": {actual_peak: 0.8, peak_detected_at: "", recommendation: "None", spill: 1},
   "Mexico City, MX": {actual_peak: 24.8, peak_detected_at: "", recommendation: "None", spill: 25},
-  "Dallas, US": {actual_peak: 14.8, peak_detected_at: "", recommendation: "None", spill: 14},
+  "Dallas, US": {actual_peak: 14.8, peak_detected_at: "", recommendation: "None", spill: 13},
   "Austin, US": {actual_peak: 19.1, peak_detected_at: "", recommendation: "None", spill: 18}
 };
 const MARKET_PRICES = {};
 const AUTO_SELECT_CITIES = ["New York, US", "Dallas, US", "Houston, US", "Atlanta, US", "Chicago, US", "Toronto, CA", "Austin, US", "Miami, US", "Buenos Aires, AR", "Denver, US", "Mexico City, MX", "Sao Paulo, BR", "Panama City, PA"];
-const AUTO_SELECT_GENERATED = "2026-12-18 20:31:28 UTC";
+const AUTO_SELECT_GENERATED = "2026-12-18 20:47:15 UTC";
 
 // ---- State ----
 const activeCities = new Set();  // city names currently monitored
