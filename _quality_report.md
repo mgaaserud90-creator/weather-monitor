@@ -7,9 +7,9 @@ Generert: 2026-12-20
 Dager kjørt: 90
 
 📊 PER-STRATEGI RESULTATER (KUMULATIV):
-   🎯 Sigma (μ−kσ): V:1021 T:3346  (23.4%)
-   🧪 Modifisert:   V:1137 T:3230  (26.0%)
-   📊 Mean-basert:  V:1423 T:2944  (32.6%)
+   🎯 Sigma (μ−kσ): V:1021 T:3347  (23.4%)
+   🧪 Modifisert:   V:1137 T:3231  (26.0%)
+   📊 Mean-basert:  V:1423 T:2945  (32.6%)
 
 🏙️ PER-BY 3-STRATEGI W/L (KUMULATIV, MIN-SAMPLE):
    By                                      Sigma       Modifisert             Mean
@@ -50,7 +50,7 @@ Dager kjørt: 90
    Paris, FR                    34W/55L (38.2%, n=89) 29W/60L (32.6%, n=89) 29W/60L (32.6%, n=89)
    Qingdao, CN                  20W/69L (22.5%, n=89) 15W/74L (16.9%, n=89) 35W/54L (39.3%, n=89)
    San Francisco, US            3W/84L (3.4%, n=87) 17W/70L (19.5%, n=87) 12W/75L (13.8%, n=87)
-   Sao Paulo, BR                17W/72L (19.1%, n=89) 27W/62L (30.3%, n=89) 19W/70L (21.3%, n=89)
+   Sao Paulo, BR                17W/73L (18.9%, n=90) 27W/63L (30.0%, n=90) 19W/71L (21.1%, n=90)
    Seattle, US                  15W/72L (17.2%, n=87) 16W/71L (18.4%, n=87) 23W/64L (26.4%, n=87)
    Seoul (Incheon), KR          29W/60L (32.6%, n=89) 5W/84L (5.6%, n=89) 25W/64L (28.1%, n=89)
    Shanghai, CN                 22W/67L (24.7%, n=89) 6W/83L (6.7%, n=89) 30W/59L (33.7%, n=89)
@@ -104,7 +104,7 @@ Dager kjørt: 90
    Paris, FR                           ⏳        ⏳        ⏳              —
    Qingdao, CN                         ⏳        ⏳        ⏳              —
    San Francisco, US                   ⏳        ⏳        ⏳              —
-   Sao Paulo, BR                       ⏳        ⏳        ⏳              —
+   Sao Paulo, BR                       ❌        ❌        ❌ 32°C or higher
    Seattle, US                         ⏳        ⏳        ⏳              —
    Seoul (Incheon), KR                 ⏳        ⏳        ⏳              —
    Shanghai, CN                        ⏳        ⏳        ⏳              —
@@ -123,7 +123,7 @@ Dager kjørt: 90
 
 🌡️ PEAK vs RESOLUTION — KUMULATIV
 
-   Samples: 6247  ·  Bias (snitt avvik): -0.512°C  ·  MAE: 1.037°C  ·  RMSE: 1.386°C  ·  Std: 1.288°C
+   Samples: 6251  ·  Bias (snitt avvik): -0.512°C  ·  MAE: 1.038°C  ·  RMSE: 1.386°C  ·  Std: 1.288°C
 
    By                         n   Bias °C     MAE    RMSE     Std  Flagg
    Beijing, CN              126     -1.51    1.62    1.97    1.27  
@@ -136,32 +136,32 @@ Dager kjørt: 90
    Wellington, NZ           129     -0.95    1.04    1.28    0.86  
    Chengdu, CN              126     -0.91    1.40    1.70    1.45  
    Houston, US              128     -0.83    1.05    1.33    1.04  
-   Panama City, PA          123     -0.79    1.05    1.35    1.10  
+   Panama City, PA          123     -0.79    1.06    1.35    1.09  
    Paris, FR                129     -0.75    0.98    1.15    0.88  
    Warsaw, PL               128     -0.73    0.92    1.18    0.93  
    Seoul (Incheon), KR      127     -0.71    0.95    1.13    0.88  
    Austin, US               126     -0.71    1.11    1.34    1.15  
    Miami, US                129     -0.70    0.98    1.19    0.97  
+   Cape Town, ZA            126     +0.69    1.15    1.51    1.35  
    Buenos Aires, AR         129     -0.68    1.09    1.30    1.11  
-   Cape Town, ZA            125     +0.68    1.15    1.51    1.35  
    London, UK               129     -0.68    0.90    1.07    0.84  
-   Amsterdam, NL            130     -0.66    0.74    0.95    0.68  
+   Amsterdam, NL            131     -0.66    0.75    0.95    0.68  
    Lucknow, IN              124     -0.64    0.95    1.14    0.94  
    Denver, US               127     -0.64    1.16    1.47    1.33  
+   Madrid, ES               131     -0.64    0.89    1.10    0.90  
    Singapore, SG            126     -0.63    0.95    1.20    1.02  
-   Madrid, ES               130     -0.63    0.89    1.10    0.90  
    Los Angeles, US          124     -0.62    1.01    1.28    1.12  
-   Chicago, US              127     -0.61    1.02    1.34    1.20  
+   Chicago, US              127     -0.62    1.02    1.34    1.20  
    Mexico City, MX          118     -0.61    1.20    1.42    1.28  
-   Milan, IT                123     -0.60    0.93    1.20    1.04  
+   Milan, IT                124     -0.59    0.93    1.20    1.04  
    Tokyo, JP                126     -0.56    1.08    1.33    1.21  
    San Francisco, US        126     +0.52    1.17    1.66    1.59  
    Dallas, US               127     -0.52    1.13    1.41    1.32  
    Kuala Lumpur, MY         127     -0.52    1.07    1.42    1.33  
    Helsinki, FI             130     -0.48    0.87    1.68    1.61  
-   New York, US             129     -0.47    0.82    1.02    0.91  
+   New York, US             129     -0.48    0.82    1.02    0.91  
+   Atlanta, US              128     -0.40    0.97    1.20    1.13  
    Shenzhen, CN             126     +0.40    1.11    1.34    1.28  
-   Atlanta, US              128     -0.39    0.96    1.19    1.13  
    Sao Paulo, BR            126     -0.38    1.25    1.58    1.54  
    Jeddah, SA               127     +0.33    0.81    1.07    1.03  
    Hong Kong, HK            122     -0.33    0.93    1.18    1.13  
