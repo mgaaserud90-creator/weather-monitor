@@ -7,16 +7,16 @@ Generert: 2026-12-23
 Dager kjørt: 90
 
 📊 PER-STRATEGI RESULTATER (KUMULATIV):
-   🎯 Sigma (μ−kσ): V:1029 T:3331  (23.6%)
-   🧪 Modifisert:   V:1100 T:3260  (25.2%)
-   📊 Mean-basert:  V:1409 T:2951  (32.3%)
+   🎯 Sigma (μ−kσ): V:1030 T:3335  (23.6%)
+   🧪 Modifisert:   V:1101 T:3264  (25.2%)
+   📊 Mean-basert:  V:1411 T:2954  (32.3%)
 
 🏙️ PER-BY 3-STRATEGI W/L (KUMULATIV, MIN-SAMPLE):
    By                                      Sigma       Modifisert             Mean
    Amsterdam, NL                40W/49L (44.9%, n=89) 42W/47L (47.2%, n=89) 42W/47L (47.2%, n=89)
    Ankara, TR                   15W/75L (16.7%, n=90) 30W/60L (33.3%, n=90) 26W/64L (28.9%, n=90)
    Atlanta, US                  13W/75L (14.8%, n=88) 0W/88L (0.0%, n=88) 28W/60L (31.8%, n=88)
-   Austin, US                   7W/81L (8.0%, n=88) 21W/67L (23.9%, n=88) 25W/63L (28.4%, n=88)
+   Austin, US                   7W/82L (7.9%, n=89) 21W/68L (23.6%, n=89) 25W/64L (28.1%, n=89)
    Beijing, CN                  28W/61L (31.5%, n=89) 13W/76L (14.6%, n=89) 21W/68L (23.6%, n=89)
    Buenos Aires, AR             27W/62L (30.3%, n=89) 22W/67L (24.7%, n=89) 25W/64L (28.1%, n=89)
    Busan, KR                    32W/57L (36.0%, n=89) 25W/64L (28.1%, n=89) 35W/54L (39.3%, n=89)
@@ -24,12 +24,12 @@ Dager kjørt: 90
    Chengdu, CN                  32W/57L (36.0%, n=89) 11W/78L (12.4%, n=89) 19W/70L (21.3%, n=89)
    Chicago, US                  12W/75L (13.8%, n=87) 15W/72L (17.2%, n=87) 32W/55L (36.8%, n=87)
    Chongqing, CN                20W/69L (22.5%, n=89) 10W/79L (11.2%, n=89) 32W/57L (36.0%, n=89)
-   Dallas, US                   2W/86L (2.3%, n=88) 1W/87L (1.1%, n=88) 16W/72L (18.2%, n=88)
+   Dallas, US                   2W/87L (2.2%, n=89) 1W/88L (1.1%, n=89) 16W/73L (18.0%, n=89)
    Denver, US                   9W/79L (10.2%, n=88) 15W/73L (17.0%, n=88) 20W/68L (22.7%, n=88)
    Guangzhou, CN                20W/69L (22.5%, n=89) 22W/67L (24.7%, n=89) 34W/55L (38.2%, n=89)
    Helsinki, FI                 27W/62L (30.3%, n=89) 32W/57L (36.0%, n=89) 43W/46L (48.3%, n=89)
    Hong Kong, HK                25W/64L (28.1%, n=89) 19W/70L (21.3%, n=89) 31W/58L (34.8%, n=89)
-   Houston, US                  14W/74L (15.9%, n=88) 16W/72L (18.2%, n=88) 28W/60L (31.8%, n=88)
+   Houston, US                  14W/75L (15.7%, n=89) 16W/73L (18.0%, n=89) 29W/60L (32.6%, n=89)
    Istanbul, TR                 16W/74L (17.8%, n=90) 31W/59L (34.4%, n=90) 25W/65L (27.8%, n=90)
    Jeddah, SA                   0W/90L (0.0%, n=90) 31W/59L (34.4%, n=90) 24W/66L (26.7%, n=90)
    Jinan, CN                    4W/0L (N/A — not enough data, n=4) 4W/0L (N/A — not enough data, n=4) 4W/0L (N/A — not enough data, n=4)
@@ -50,7 +50,7 @@ Dager kjørt: 90
    Paris, FR                    36W/53L (40.4%, n=89) 30W/59L (33.7%, n=89) 28W/61L (31.5%, n=89)
    Qingdao, CN                  19W/70L (21.3%, n=89) 16W/73L (18.0%, n=89) 35W/54L (39.3%, n=89)
    San Francisco, US            3W/84L (3.4%, n=87) 16W/71L (18.4%, n=87) 11W/76L (12.6%, n=87)
-   Sao Paulo, BR                16W/73L (18.0%, n=89) 27W/62L (30.3%, n=89) 19W/70L (21.3%, n=89)
+   Sao Paulo, BR                16W/74L (17.8%, n=90) 27W/63L (30.0%, n=90) 19W/71L (21.1%, n=90)
    Seattle, US                  15W/72L (17.2%, n=87) 17W/70L (19.5%, n=87) 23W/64L (26.4%, n=87)
    Seoul (Incheon), KR          29W/60L (32.6%, n=89) 3W/86L (3.4%, n=89) 26W/63L (29.2%, n=89)
    Shanghai, CN                 22W/67L (24.7%, n=89) 4W/85L (4.5%, n=89) 29W/60L (32.6%, n=89)
@@ -60,7 +60,7 @@ Dager kjørt: 90
    Tel Aviv, IL                 29W/61L (32.2%, n=90) 10W/80L (11.1%, n=90) 37W/53L (41.1%, n=90)
    Tokyo, JP                    19W/70L (21.3%, n=89) 27W/62L (30.3%, n=89) 33W/56L (37.1%, n=89)
    Toronto, CA                  9W/79L (10.2%, n=88) 33W/55L (37.5%, n=88) 34W/54L (38.6%, n=88)
-   Warsaw, PL                   36W/53L (40.4%, n=89) 27W/62L (30.3%, n=89) 42W/47L (47.2%, n=89)
+   Warsaw, PL                   37W/53L (41.1%, n=90) 28W/62L (31.1%, n=90) 43W/47L (47.8%, n=90)
    Wellington, NZ               32W/55L (36.8%, n=87) 33W/54L (37.9%, n=87) 35W/52L (40.2%, n=87)
    Wuhan, CN                    25W/64L (28.1%, n=89) 27W/62L (30.3%, n=89) 35W/54L (39.3%, n=89)
    Zhengzhou, CN                2W/4L (33.3%, n=6) 0W/6L (0.0%, n=6) 0W/6L (0.0%, n=6)
@@ -70,7 +70,7 @@ Dager kjørt: 90
    Amsterdam, NL                       ⏳        ⏳        ⏳              —
    Ankara, TR                          ❌        ❌        ❌          8.0°C
    Atlanta, US                         ⏳        ⏳        ⏳              —
-   Austin, US                          ⏳        ⏳        ⏳              —
+   Austin, US                          ❌        ❌        ❌        63-64°F
    Beijing, CN                         ⏳        ⏳        ⏳              —
    Buenos Aires, AR                    ⏳        ⏳        ⏳              —
    Busan, KR                           ⏳        ⏳        ⏳              —
@@ -78,12 +78,12 @@ Dager kjørt: 90
    Chengdu, CN                         ⏳        ⏳        ⏳              —
    Chicago, US                         ⏳        ⏳        ⏳              —
    Chongqing, CN                       ⏳        ⏳        ⏳              —
-   Dallas, US                          ⏳        ⏳        ⏳              —
+   Dallas, US                          ❌        ❌        ❌        61-62°F
    Denver, US                          ⏳        ⏳        ⏳              —
    Guangzhou, CN                       ⏳        ⏳        ⏳              —
    Helsinki, FI                        ⏳        ⏳        ⏳              —
    Hong Kong, HK                       ⏳        ⏳        ⏳              —
-   Houston, US                         ⏳        ⏳        ⏳              —
+   Houston, US                         ❌        ❌        ✅        71-72°F
    Istanbul, TR                        ❌        ❌        ❌         16.0°C
    Jeddah, SA                          ❌        ❌        ❌         34.0°C
    Jinan, CN                           ⏳        ⏳        ⏳              —
@@ -104,7 +104,7 @@ Dager kjørt: 90
    Paris, FR                           ⏳        ⏳        ⏳              —
    Qingdao, CN                         ⏳        ⏳        ⏳              —
    San Francisco, US                   ⏳        ⏳        ⏳              —
-   Sao Paulo, BR                       ⏳        ⏳        ⏳              —
+   Sao Paulo, BR                       ❌        ❌        ❌         35.0°C
    Seattle, US                         ⏳        ⏳        ⏳              —
    Seoul (Incheon), KR                 ⏳        ⏳        ⏳              —
    Shanghai, CN                        ⏳        ⏳        ⏳              —
@@ -114,7 +114,7 @@ Dager kjørt: 90
    Tel Aviv, IL                        ❌        ❌        ✅         25.0°C
    Tokyo, JP                           ⏳        ⏳        ⏳              —
    Toronto, CA                         ⏳        ⏳        ⏳              —
-   Warsaw, PL                          ⏳        ⏳        ⏳              —
+   Warsaw, PL                          ✅        ✅        ✅          6.0°C
    Wellington, NZ                      ⏳        ⏳        ⏳              —
    Wuhan, CN                           ⏳        ⏳        ⏳              —
    Zhengzhou, CN                       ⏳        ⏳        ⏳              —
