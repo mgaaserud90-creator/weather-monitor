@@ -7,9 +7,9 @@ Generert: 2026-12-26
 Dager kjørt: 90
 
 📊 PER-STRATEGI RESULTATER (KUMULATIV):
-   🎯 Sigma (μ−kσ): V:1044 T:3305  (24.0%)
-   🧪 Modifisert:   V:1091 T:3258  (25.1%)
-   📊 Mean-basert:  V:1411 T:2938  (32.4%)
+   🎯 Sigma (μ−kσ): V:1044 T:3306  (24.0%)
+   🧪 Modifisert:   V:1092 T:3258  (25.1%)
+   📊 Mean-basert:  V:1412 T:2938  (32.5%)
 
 🏙️ PER-BY 3-STRATEGI W/L (KUMULATIV, MIN-SAMPLE):
    By                                      Sigma       Modifisert             Mean
@@ -31,7 +31,7 @@ Dager kjørt: 90
    Hong Kong, HK                26W/61L (29.9%, n=87) 18W/69L (20.7%, n=87) 31W/56L (35.6%, n=87)
    Houston, US                  15W/73L (17.0%, n=88) 16W/72L (18.2%, n=88) 30W/58L (34.1%, n=88)
    Istanbul, TR                 17W/72L (19.1%, n=89) 29W/60L (32.6%, n=89) 27W/62L (30.3%, n=89)
-   Jeddah, SA                   0W/89L (0.0%, n=89) 31W/58L (34.8%, n=89) 21W/68L (23.6%, n=89)
+   Jeddah, SA                   0W/90L (0.0%, n=90) 32W/58L (35.6%, n=90) 22W/68L (24.4%, n=90)
    Jinan, CN                    1W/0L (N/A — not enough data, n=1) 1W/0L (N/A — not enough data, n=1) 1W/0L (N/A — not enough data, n=1)
    Karachi, PK                  13W/76L (14.6%, n=89) 13W/76L (14.6%, n=89) 32W/57L (36.0%, n=89)
    Kuala Lumpur, MY             4W/85L (4.5%, n=89) 35W/54L (39.3%, n=89) 28W/61L (31.5%, n=89)
@@ -85,7 +85,7 @@ Dager kjørt: 90
    Hong Kong, HK                       ⏳        ⏳        ⏳              —
    Houston, US                         ⏳        ⏳        ⏳              —
    Istanbul, TR                        ⏳        ⏳        ⏳              —
-   Jeddah, SA                          ⏳        ⏳        ⏳              —
+   Jeddah, SA                          ❌        ✅        ✅         32.0°C
    Jinan, CN                           ⏳        ⏳        ⏳              —
    Karachi, PK                         ❌        ❌        ❌         24.0°C
    Kuala Lumpur, MY                    ⏳        ⏳        ⏳              —
@@ -123,7 +123,7 @@ Dager kjørt: 90
 
 🌡️ PEAK vs RESOLUTION — KUMULATIV
 
-   Samples: 6529  ·  Bias (snitt avvik): -0.509°C  ·  MAE: 1.040°C  ·  RMSE: 1.389°C  ·  Std: 1.292°C
+   Samples: 6530  ·  Bias (snitt avvik): -0.509°C  ·  MAE: 1.040°C  ·  RMSE: 1.389°C  ·  Std: 1.292°C
 
    By                         n   Bias °C     MAE    RMSE     Std  Flagg
    Beijing, CN              132     -1.51    1.62    1.98    1.28  
@@ -169,7 +169,7 @@ Dager kjørt: 90
    Jinan, CN                  6     +0.32    0.35    0.47    0.39  
    Hong Kong, HK            127     -0.31    0.91    1.15    1.12  
    Manila, PH               132     -0.31    0.91    1.10    1.06  
-   Jeddah, SA               132     +0.31    0.79    1.06    1.02  
+   Jeddah, SA               133     +0.31    0.79    1.06    1.02  
    Tel Aviv, IL             138     -0.27    0.78    1.11    1.08  
    Ankara, TR               135     -0.12    0.81    1.12    1.12  
    Qingdao, CN              130     +0.10    0.75    0.97    0.96  

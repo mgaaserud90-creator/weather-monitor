@@ -193,10 +193,20 @@ const ALL_CITIES = [
   {name: "Panama City, PA", lat: 8.9733, lon: -79.5556, tz: "America/Panama", peakStart: 14, peakEnd: 17},
   {name: "Jinan, CN", lat: 36.8572, lon: 117.2158, tz: "Asia/Shanghai", peakStart: 14, peakEnd: 16}
 ];
-const ACTUAL_PEAK_DATA = {};
+const ACTUAL_PEAK_DATA = {
+  "Amsterdam, NL": {actual_peak: 11.3, peak_detected_at: "2026-12-26T20:16:31.420331+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=0.7°C)", spill: 12},
+  "Helsinki, FI": {actual_peak: 5.8, peak_detected_at: "2026-12-26T20:16:31.988617+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=0.2°C)", spill: 6},
+  "Istanbul, TR": {actual_peak: 7.6, peak_detected_at: "2026-12-26T20:16:32.525202+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=-0.6°C)", spill: 7},
+  "Munich, DE": {actual_peak: 7.7, peak_detected_at: "2026-12-26T20:16:33.074207+00:00", recommendation: "⏳ AVVENT — peak=7.7°C, spill=9°C (gap=1.3°C)", spill: 9},
+  "Moscow, RU": {actual_peak: -1.7, peak_detected_at: "2026-12-26T20:16:33.658122+00:00", recommendation: "⏳ AVVENT — peak=-1.7°C, spill=1°C (gap=2.7°C)", spill: 1},
+  "Paris, FR": {actual_peak: 10.7, peak_detected_at: "2026-12-26T20:16:34.227401+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=0.3°C)", spill: 11},
+  "Warsaw, PL": {actual_peak: 5.3, peak_detected_at: "2026-12-26T20:16:34.789264+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=-0.3°C)", spill: 5},
+  "Milan, IT": {actual_peak: 8.7, peak_detected_at: "2026-12-26T20:16:35.400745+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=-0.7°C)", spill: 8},
+  "Jeddah, SA": {actual_peak: 32.3, peak_detected_at: "2026-12-26T20:16:35.971475+00:00", recommendation: "⏳ AVVENT — temp nærmer seg spill (gap=-2.3°C)", spill: 30}
+};
 const MARKET_PRICES = {};
-const AUTO_SELECT_CITIES = ["Madrid, ES", "Paris, FR", "Munich, DE", "New York, US", "London, UK", "Milan, IT", "Atlanta, US", "Toronto, CA", "Amsterdam, NL", "Warsaw, PL", "Miami, US", "Buenos Aires, AR", "Sao Paulo, BR", "Panama City, PA"];
-const AUTO_SELECT_GENERATED = "2026-12-26 18:26:54 UTC";
+const AUTO_SELECT_CITIES = ["New York, US", "Dallas, US", "Houston, US", "Atlanta, US", "Chicago, US", "Toronto, CA", "Austin, US", "Miami, US", "Buenos Aires, AR", "Denver, US", "Mexico City, MX", "Sao Paulo, BR", "Panama City, PA"];
+const AUTO_SELECT_GENERATED = "2026-12-26 20:19:17 UTC";
 
 // ---- State ----
 const activeCities = new Set();  // city names currently monitored
